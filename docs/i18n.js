@@ -36,7 +36,7 @@ function applyLanguage(lang) {
 
 document.addEventListener("DOMContentLoaded", () => {
   for (const a of document.querySelectorAll("a.email")) {
-    a.href = "mailto:" + SUPPORT_EMAIL + "?subject=Nouri";
+    a.href = "mailto:" + SUPPORT_EMAIL + "?subject=Nerpa";
     a.textContent = SUPPORT_EMAIL;
   }
   for (const btn of document.querySelectorAll("[data-set-lang]")) {

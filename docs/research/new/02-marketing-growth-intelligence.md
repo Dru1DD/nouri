@@ -1,9 +1,9 @@
-# Nuori — Task 2: Marketing & Growth Intelligence
+# Nerpa — Task 2: Marketing & Growth Intelligence
 
 **Дата исследования и доступа ко всем источникам: 2026-10-10**, если не указано иное.
 Метки по Shared Research Brief: **[FACT]**, **[ESTIMATE]**, **[INFERENCE]**, **[UNKNOWN]**, **[HYPOTHESIS]**.
 
-> Это исследование рынка, а не доказательство product-market fit. Данные конкурентов показывают, какие механики существуют. Работают ли они для Nuori, можно узнать только из собственных экспериментов.
+> Это исследование рынка, а не доказательство product-market fit. Данные конкурентов показывают, какие механики существуют. Работают ли они для Nerpa, можно узнать только из собственных экспериментов.
 
 ---
 
@@ -37,7 +37,7 @@
    - [FACT] У Shotsy сейчас ~29 активных объявлений в Meta (в просмотренной выборке старт — июль–сентябрь 2026) с текстом «1M+ downloads, 4.9 stars» и «Free 7-day trial».
    - [FACT] MeAgain использует partnership ads от имени GLP-1-креаторов (например, «theglp1rn with MeAgain App»): так оформлены 24 из 25 загруженных объявлений.
    - [FACT] WaterMinder с 2026-09-21 крутит десятки persona-объявлений: фитнес, предприниматели, родители, путешественники.
-   - [INFERENCE] Для Nuori с 12 тестировщиками и без измеренного удержания платная реклама пока может только проверить формулировку сообщения, но не масштабировать рост.
+   - [INFERENCE] Для Nerpa с 12 тестировщиками и без измеренного удержания платная реклама пока может только проверить формулировку сообщения, но не масштабировать рост.
 
 3. **Самый воспроизводимый для соло-фаундера кейс — Cadence** (indie medication reminder, релиз 2026-02-19). Его стратегия состоит из трёх частей:
    - (а) позиционирование через боль «no subscription», включая subtitle «Pill reminder, no monthly fee» и локализованный DE-subtitle «Pillen-Erinnerung ohne Abo»;
@@ -51,8 +51,8 @@
    - [FACT] Под постом Cadence первый содержательный вопрос: «The native Health app medication reminder is pretty good… How is this different?».
    - [FACT] Apple Watch даёт Skipped / Taken / Remind Me in 10 Minutes и follow-up через 30 минут ([Apple Support 105064](https://support.apple.com/en-us/105064), опубликовано 2026-09-14).
    - [FACT] У Apple Medications на Watch (разработчик — Apple) есть complication: «Use the Medications app as a complication on your watch face to see your schedule or quickly open the app» ([App Store](https://apps.apple.com/us/app/medications/id1621166653)).
-   - [INFERENCE] «Лекарства на циферблате» и «Taken / Skip с часов» — **не** отличия Nuori. Остающиеся кандидаты в отличия: вода и лекарства в **одном** взгляде или complication, логирование воды одним касанием с запястья, единый дневной статус «доза + вода». Все они — [HYPOTHESIS].
-   - [INFERENCE] Любой message Nuori должен заранее отвечать на вопрос «чем это лучше Health?». Иначе ручной рекрутинг будет упираться в это возражение.
+   - [INFERENCE] «Лекарства на циферблате» и «Taken / Skip с часов» — **не** отличия Nerpa. Остающиеся кандидаты в отличия: вода и лекарства в **одном** взгляде или complication, логирование воды одним касанием с запястья, единый дневной статус «доза + вода». Все они — [HYPOTHESIS].
+   - [INFERENCE] Любой message Nerpa должен заранее отвечать на вопрос «чем это лучше Health?». Иначе ручной рекрутинг будет упираться в это возражение.
 
 5. **Найден конкретный незакрытый сценарий: hydration + ADHD + complication.** [FACT] Пользователь r/AppleWatch с ADHD просит «a hydration app with a complication… at most one touch interactions». В качестве обходного пути ему советуют использовать Medications для воды ([2026-07-30](https://www.reddit.com/r/AppleWatch/comments/1vaykj7/hydration_reminder_app_with_minimal_interface/)). [HYPOTHESIS] Сегмент «ADHD: вода + лекарства + одно касание с запястья» — кандидат для ручного рекрутинга. Это один тред, а не измеренный спрос.
 
@@ -62,7 +62,7 @@
    - [FACT] Польские medication-приложения существуют (APPteczka — 1 оценка, AppTeczka — 3), то есть польское название само по себе тяги не даёт (раздел 2.2a).
    - [INFERENCE] Польский — место для дешёвого эксперимента с ASO и локальной прессой. Строить на нём бизнес нельзя.
 
-7. **У Nuori есть три проблемы маркетинговой инфраструктуры, которые блокируют любой канал.** Их нужно исправить до экспериментов.
+7. **У Nerpa есть три проблемы маркетинговой инфраструктуры, которые блокируют любой канал.** Их нужно исправить до экспериментов.
    - [FACT] Сайт `dru1dd.github.io/nouri` ведёт с «water, calories and medication reminders» и «Log it in seconds», а не с гипотезой Watch-first meds + hydration.
    - [FACT] На сайте нет ни email-формы, ни ссылки на TestFlight. Конверсию из любого поста измерить нельзя.
    - [FACT] Имя «Nouri» в US App Store уже занято как минимум четырьмя приложениями, включая «Nouri: AI Calorie Tracker». В брифе используется «Nuori». Брендовый поиск будет вести к чужому калорийному трекеру.
@@ -73,7 +73,7 @@
    - SEO — одна-три страницы-инструмента по шаблону Cadence как долгосрочная ставка.
    - Product Hunt — позже, только как credibility-точка.
 
-   Уверенность: средняя. Логика основана на кейсах, а не на данных Nuori.
+   Уверенность: средняя. Логика основана на кейсах, а не на данных Nerpa.
 
 **Что подтверждено:** каналы и сообщения конкурентов в Meta Ad Library на 2026-10-10; SEO-структура Cadence и WaterMinder; результаты PH для категории; Reddit-кейсы Cadence и Shotsy; локализация названий; коллизия имени Nouri.
 **Что неизвестно:** эффективность любого канала конкурентов (CAC, конверсии, удержание); поисковый спрос; позиции в Google; Apple Ads.
@@ -135,12 +135,12 @@
 
 Источник: iTunes Search API с параметром `country`, локальные запросы, 2026-10-10. Числа — количество оценок в storefront этой страны.
 
-| Страна | Запросы | Локальные / нишевые игроки | Особенности | Вывод для Nuori [INFERENCE] |
+| Страна | Запросы | Локальные / нишевые игроки | Особенности | Вывод для Nerpa [INFERENCE] |
 |---|---|---|---|---|
 | **PL** | «przypomnienie o lekach», «leki przypomnienie», «picie wody» | Waterful (Listonic sp. z o.o., польская компания, 1 843); «Drink Water Reminder - Tracker App» (id1341658567, на странице — английский title, 414); APPteczka (Rafal Mirowski, 1); AppTeczka (ONEPHARMA, 3) | Medication-выдача: MyTherapy 1 871, дальше ≤229. Польская tech-пресса пишет о польских приложениях ([Spider's Web о Waterful, 2021](https://spidersweb.pl/2021/02/waterful-aplikacja-picie-wody.html)) | Локальные польские приложения есть, но с единицами оценок: польское название само по себе не даёт тяги. Окно для ASO есть, но рынок маленький |
 | **DE** | «Tabletten Erinnerung», «Wasser trinken» | mediteo (20 294), MyTherapy (15 381), TOM – Tabletten Erinnerung (Innovation 6 GmbH, 419); Gerolsteiner TrinkCheck (4 095) — приложение бренда минеральной воды | Лидеры локализуют title; MyTherapy крутит GLP-1-рекламу в DE [FACT] | Самый конкурентный из EU-рынков: бесплатные локальные лидеры и paid. Не стартовый рынок |
-| **FR** | «rappel medicament» | Peach : rappel de médicaments (1 325; по App Store — команда фармацевтов, пациентов и инженеров), Medicaments • Medico (Pierre Boudoin, 2 390), TOM (391) | MyTherapy (4 039) и Medisafe (4 904) локализованы | Есть французские indie-игроки с тысячами оценок; языка FR у Nuori нет |
-| **NL** | «medicijn herinnering» | MedApp Nederland B.V. (1 296) | MyTherapy, Medisafe, Pill Reminder AiO локализованы на NL | Маленький рынок с локальным игроком; языка NL у Nuori нет |
+| **FR** | «rappel medicament» | Peach : rappel de médicaments (1 325; по App Store — команда фармацевтов, пациентов и инженеров), Medicaments • Medico (Pierre Boudoin, 2 390), TOM (391) | MyTherapy (4 039) и Medisafe (4 904) локализованы | Есть французские indie-игроки с тысячами оценок; языка FR у Nerpa нет |
+| **NL** | «medicijn herinnering» | MedApp Nederland B.V. (1 296) | MyTherapy, Medisafe, Pill Reminder AiO локализованы на NL | Маленький рынок с локальным игроком; языка NL у Nerpa нет |
 | **GB** | «medication reminder» | — (лидеры US) | Pill Buddy 93 против 1 788 в US | Англоязычный, без перевода; кандидат №2 после US для EN-сообщений |
 
 **Что подтверждено:** состав выдачи API по странам; наличие локальных игроков.
@@ -187,10 +187,10 @@
 
 Важные оговорки:
 - [FACT] Количество результатов в Meta Ad Library — это число объявлений, а не бюджет. Длительность показа и количество версий — слабые косвенные сигналы того, что объявление окупается. Это [INFERENCE], а не доказательство.
-- [FACT] Поиск по ключу «Medisafe» в US возвращает 2 активных объявления pharma-бренда OGSIVEO (nirogacestat). Их текст скрыт за возрастной проверкой, поэтому само упоминание Medisafe не видно. [INFERENCE] Поиск по ключу находит объявление, где слово встречается в тексте или ссылке, поэтому вероятно, что реклама упоминает Medisafe. Это согласуется с B2B-моделью Medisafe «solutions/for-pharma» ([medisafe.com](https://medisafe.com/solutions/for-pharma)): pharma продвигает приложение среди своих пациентов. Для Nuori это не воспроизводимо.
+- [FACT] Поиск по ключу «Medisafe» в US возвращает 2 активных объявления pharma-бренда OGSIVEO (nirogacestat). Их текст скрыт за возрастной проверкой, поэтому само упоминание Medisafe не видно. [INFERENCE] Поиск по ключу находит объявление, где слово встречается в тексте или ссылке, поэтому вероятно, что реклама упоминает Medisafe. Это согласуется с B2B-моделью Medisafe «solutions/for-pharma» ([medisafe.com](https://medisafe.com/solutions/for-pharma)): pharma продвигает приложение среди своих пациентов. Для Nerpa это не воспроизводимо.
 - [UNKNOWN] Google Ads Transparency Center и TikTok Ad Library не проверялись. Отсутствие отметок в строке 10 по Google и TikTok не означает отсутствия рекламы.
 
-### 2.4. Собственные активы Nuori (аудит, 2026-10-10)
+### 2.4. Собственные активы Nerpa (аудит, 2026-10-10)
 
 | Актив | Состояние | Проблема для роста |
 |---|---|---|
@@ -200,7 +200,7 @@
 | Приватность | «No account, no ads, no tracking» | Сильный аргумент, но Cadence и GoodPill используют тот же («No account. No cloud.»). Это не уникальное отличие |
 | Локализация | EN / RU / UK / PL на сайте и в приложении | Польский — реальное преимущество для PL storefront (см. 2.2). DE / FR / NL нет |
 
-**Что подтверждено:** присутствие и сообщения каналов, перечисленные в матрице; аудит активов Nuori.
+**Что подтверждено:** присутствие и сообщения каналов, перечисленные в матрице; аудит активов Nerpa.
 **Что неизвестно:** эффективность каналов, бюджеты, Google и TikTok реклама, Apple Ads по конкурентам, реальные позиции в поиске.
 **Уверенность:** высокая — в фактах присутствия; низкая — в выводах об эффективности (публичных результатов почти нет).
 **Что делать основателю:** до любых внешних экспериментов привести в порядок три вещи — сообщение на сайте, захват интереса (email и TestFlight), решение по имени (раздел 9, неделя 1).
@@ -218,7 +218,7 @@
   - [FACT] Сейчас ~29 активных Meta-объявлений; в 5 просмотренных образцах старт 2026-07-27 … 2026-09-29, формат — видео с текстом «The app people recommend to anyone tracking their GLP-1 journey. 1M+ downloads, 4.9 stars, and it actually gets it.» и CTA «Download», «Free 7-day trial».
   - [FACT] В r/Zepbound пользователь пишет: «I got the paid version simply because I really admire her» — конверсия через историю основательницы ([2026-08-09](https://www.reddit.com/r/Zepbound/comments/1vk1gt7/if_you_use_an_app_like_shotsy_what_metrics_do_you/)).
 - **[INFERENCE] Механика:** (1) фаундер — член сообщества с острой и регулярной проблемой; (2) продукт производит контент, которым хочется делиться (графики уровня препарата); (3) ASO по брендам препаратов (subtitle «GLP1 Shot - Zepbound, Wegovy»; DE-title «Mounjaro Tracker - Shotsy»); (4) только после этого — деньги и paid.
-- **Что воспроизводимо для Nuori:**
+- **Что воспроизводимо для Nerpa:**
   - работа фаундера внутри сообщества;
   - shareable-артефакт (например, недельная карточка «water + doses»);
   - ASO по языку сообщества.
@@ -232,7 +232,7 @@
   - «Two months into my GLP-1 I couldn't answer three basic questions about my own week…»;
   - «Nobody tells you what GLP-1 shot day is supposed to look like… Now the app knows when my dose is due, so the checklist is just there on the day».
 - [FACT] Оценки: US 36 543 против GB 185 и DE 29.
-- [INFERENCE] Рост MeAgain — это US-paid через креаторов. Механика дорогая и требует бюджета и команды. Для Nuori полезен **формат сообщения**: история «shot day checklist» от первого лица. Сам канал не подходит.
+- [INFERENCE] Рост MeAgain — это US-paid через креаторов. Механика дорогая и требует бюджета и команды. Для Nerpa полезен **формат сообщения**: история «shot day checklist» от первого лица. Сам канал не подходит.
 
 ### 3.3. Cadence — indie playbook «no subscription + SEO + Reddit-промокоды»
 
@@ -259,14 +259,14 @@
   - «As a mom/dad you remember everyone else's needs…»;
   - «Travel changes everything… You remembered your passport… But did you remember your water?»;
   - фитнес-версия.
-- [INFERENCE] Программный SEO и тестирование персон в рекламе — механики компании с 13-летней историей. Для Nuori из этого реально скопировать **один калькулятор** и **подход «сообщение под персону»** для органических постов.
+- [INFERENCE] Программный SEO и тестирование персон в рекламе — механики компании с 13-летней историей. Для Nerpa из этого реально скопировать **один калькулятор** и **подход «сообщение под персону»** для органических постов.
 
 ### 3.5. Pill Buddy — бывший Duolingo PM: геймификация + indie-пресса + маленький paid
 
 - [FACT] Релиз 2025-05-21. iPhone-only, 1 язык. US 1 788 оценок, почти ноль вне US. Supporter-подписка: $4.99 в месяц или $35.90 в год (US).
 - [FACT] 9to5Mac Indie App Spotlight от 2025-06-07: «Designed by a former Duolingo Product Manager». Маскот, звонок-напоминание, streaks ([9to5Mac](https://9to5mac.com/?p=1004129)).
 - [FACT] Одно активное Meta-объявление с 2026-02-28: «Forgot to take your meds again? This app can help!», CTA «Install now».
-- [INFERENCE] Сочетание «узнаваемая история фаундера + эмоциональный маскот + узкая indie-пресса» дало заметный для indie результат в US. Watch не участвовал. Для Nuori воспроизводимо: питч в 9to5Mac Indie App Spotlight (по данным неподтверждённого зеркала X, в теме письма нужно «indie», плюс скриншоты и press kit).
+- [INFERENCE] Сочетание «узнаваемая история фаундера + эмоциональный маскот + узкая indie-пресса» дало заметный для indie результат в US. Watch не участвовал. Для Nerpa воспроизводимо: питч в 9to5Mac Indie App Spotlight (по данным неподтверждённого зеркала X, в теме письма нужно «indie», плюс скриншоты и press kit).
 
 ### 3.6. MyTherapy (DE) — pharma-B2B и GLP-1 paid в Германии
 
@@ -308,7 +308,7 @@
 | Cadence | «medication reminders simplified» — iPhone с «Lisinopril is overdue» | «spot the patterns — Cadence connects the dots» (insights) | iPhone-экраны | Watch-скриншот — последний (6-й). Продаёт insights, а не запястье |
 | Pill Buddy | «A fun way to track your meds» — маскот | «Reminders & phone calls you won't ignore»: «I Will Haunt Your Phone», «You Can't Ghost Me!» | «Playful widgets to stay on track»: «Meds due!» | Эмоция и юмор вместо функций; обещание «не проигнорируешь» |
 
-[INFERENCE] Совет «первый скриншот — запястье» для Nuori имеет опору (WaterMinder так делает), но это значит, что Watch-first визуал сам по себе не выделит Nuori среди hydration-приложений. Отличие должно быть в содержимом кадра: **доза и вода в одном взгляде**. В medication-категории Watch на первых экранах не показывает ни Cadence, ни Pill Buddy, ни Shotsy. Там это может быть заметнее [HYPOTHESIS].
+[INFERENCE] Совет «первый скриншот — запястье» для Nerpa имеет опору (WaterMinder так делает), но это значит, что Watch-first визуал сам по себе не выделит Nerpa среди hydration-приложений. Отличие должно быть в содержимом кадра: **доза и вода в одном взгляде**. В medication-категории Watch на первых экранах не показывает ни Cadence, ни Pill Buddy, ни Shotsy. Там это может быть заметнее [HYPOTHESIS].
 
 **Сводный вывод по разделу:**
 - **Что подтверждено:** механики и тексты восьми кейсов; слабые результаты PH в категории; масштаб Reddit-промо (сотни пользователей).
@@ -365,9 +365,9 @@ Paywall и onboarding конкурентов **не наблюдались на�
 
 ### 4.5. MyTherapy (DE)
 
-Discovery идёт через Meta-видео («Abnehm-Präparate») и через pharma и аптеку Redcare (B2B). Магазин — локализованный title «MyTherapy Tabletten Erinnerung». Paywall: «Ad-free Subscription» $0.99–9.99 и «Plus — Lifetime» $49.99 (US). Основная монетизация — B2B [INFERENCE по рекламе «engage 25M+ patients»]. Для Nuori эта воронка не воспроизводима, но объясняет, почему в DE бесплатные лидеры сильны.
+Discovery идёт через Meta-видео («Abnehm-Präparate») и через pharma и аптеку Redcare (B2B). Магазин — локализованный title «MyTherapy Tabletten Erinnerung». Paywall: «Ad-free Subscription» $0.99–9.99 и «Plus — Lifetime» $49.99 (US). Основная монетизация — B2B [INFERENCE по рекламе «engage 25M+ patients»]. Для Nerpa эта воронка не воспроизводима, но объясняет, почему в DE бесплатные лидеры сильны.
 
-### 4.6. Метрики, которые Nuori должен измерять сам (вместо чужих конверсий)
+### 4.6. Метрики, которые Nerpa должен измерять сам (вместо чужих конверсий)
 
 Нельзя подставлять «средние по индустрии» конверсии: рынки, цены и каналы несопоставимы. Вместо этого нужна собственная минимальная воронка.
 
@@ -392,7 +392,7 @@ Discovery идёт через Meta-видео («Abnehm-Präparate») и чер�
 
 Дата доступа — 2026-10-10. «Старт» означает дату начала показа в Meta Ad Library.
 
-| # | Источник / дата | Оригинальное сообщение | Аудитория | CTA | Механика [INFERENCE] | Воспроизводимость для Nuori |
+| # | Источник / дата | Оригинальное сообщение | Аудитория | CTA | Механика [INFERENCE] | Воспроизводимость для Nerpa |
 |---|---|---|---|---|---|---|
 | 1 | [Shotsy Meta](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=Shotsy&search_type=keyword_unordered&media_type=all), старт 2026-07-27 | «The app people recommend to anyone tracking their GLP-1 journey. 1M+ downloads, 4.9 stars, and it actually gets it.» | GLP-1 US | «Start tracking your GLP-1 today!» / «Free 7-day trial» | Social proof | Формат «recommended by people like you» — после первых отзывов |
 | 2 | [MeAgain Meta](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=%22MeAgain%22&search_type=keyword_exact_phrase&media_type=all), 2026-09-02 | «Nobody tells you what GLP-1 shot day is supposed to look like… Now the app knows when my dose is due, so the checklist is just there on the day» | GLP-1 новички | (видео) | Creator partnership ad, первое лицо | Текст-формат — да; канал — нет |
@@ -403,7 +403,7 @@ Discovery идёт через Meta-видео («Abnehm-Präparate») и чер�
 | 7 | [Pill Buddy Meta](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&q=%22Pill%20Buddy%22&search_type=keyword_exact_phrase&media_type=all), 2026-02-28 | «Forgot to take your meds again? This app can help!» | Забывающие | «Install now» | Боль в вопросе | Да (если будет paid-тест) |
 | 8 | [MyTherapy Meta DE](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=DE&q=%22MyTherapy%22&search_type=keyword_exact_phrase&media_type=all), 2026-09-14 | «Verlässliche Erinnerungen für deine Abnehm-Präparate. Jetzt MyTherapy App downloaden.» | GLP-1 DE | «Install now» | Сегмент на родном языке | Сигнал о конкуренции в DE |
 | 9 | [Cadence r/AppHookup](https://www.reddit.com/r/AppHookup/comments/1tl6c1i/ios_cadence_medication_reminders_that_actually/), 2026-05-23 | «[iOS] Cadence: medication reminders that actually work [Pro ($9.99) → free with code]» / «Your data stays yours. No account. No third-party servers. No subscription by default.» | Охотники за скидками на iOS | Промокод | Раздача → отзывы и фидбек | **Да, сразу после публичного релиза** |
-| 10 | [Cadence vs Apple Health](https://www.cadencehealth.app/blog/cadence-vs-apple-health/), 2026-06-01 | «a solid, free reminder with a real adherence history… for one or two simple medications it may be all you need» | Ищущие сравнение | «Download on the App Store» | Честное сравнение снимает возражение | **Да — шаблон для Nuori** |
+| 10 | [Cadence vs Apple Health](https://www.cadencehealth.app/blog/cadence-vs-apple-health/), 2026-06-01 | «a solid, free reminder with a real adherence history… for one or two simple medications it may be all you need» | Ищущие сравнение | «Download on the App Store» | Честное сравнение снимает возражение | **Да — шаблон для Nerpa** |
 | 11 | Cadence App Store (DE) | «Pillen-Erinnerung ohne Abo» | DE, усталость от подписок | Get | ASO по боли | Да (PL: «bez abonamentu» — [HYPOTHESIS]) |
 | 12 | [WaterMinder site](https://waterminder.com) | «Drink More Water Without Having To Think About It» / «Hydration That Lives On Your Wrist» | Общая | «Build My Hydration Habit» | Watch как отдельная секция | Да |
 | 13 | [WaterMinder calculator](https://waterminder.com/calculator/how-much-water-should-i-drink.html) | Калькулятор нормы воды | SEO «how much water» | В приложение | Инструмент-магнит | Да (1 страница) |
@@ -415,11 +415,11 @@ Discovery идёт через Meta-видео («Abnehm-Präparate») и чер�
 
 ---
 
-## 6. Сравнение каналов для Nuori
+## 6. Сравнение каналов для Nerpa
 
 Все оценки времени и стоимости — **[ESTIMATE]** автора отчёта для одного человека. Это не измерения.
 
-| Канал | Стоимость запуска | Время до первого сигнала | Личный доступ к аудитории | Релевантность | Измеримость | Повторяемость | Главные риски | Итог для Nuori |
+| Канал | Стоимость запуска | Время до первого сигнала | Личный доступ к аудитории | Релевантность | Измеримость | Повторяемость | Главные риски | Итог для Nerpa |
 |---|---|---|---|---|---|---|---|---|
 | Ручной рекрутинг в сообществах (Reddit-комментарии на запросы, DM, группы) | $0 | Дни | Высокий | Высокая (люди сами описывают проблему) | Высокая (UTM + форма) | Средняя | Правила сабреддитов о самопромо; бан; «vs Apple Health» | **Канал №1** |
 | Текущие 12 тестировщиков и личная сеть | $0 | Дни | Максимальный | Неизвестна (друзья ≠ ICP) | Высокая | Низкая | Вежливые, а не честные ответы | Обязательно, но как фидбек, не как рост |
@@ -460,7 +460,7 @@ Discovery идёт через Meta-видео («Abnehm-Präparate») и чер�
 
 ---
 
-## 7. Рекомендация: два первых канала для Nuori
+## 7. Рекомендация: два первых канала для Nerpa
 
 ### Канал 1 — Founder-led ручной рекрутинг в узких сообществах + текущие тестировщики
 
@@ -483,7 +483,7 @@ Discovery идёт через Meta-видео («Abnehm-Präparate») и чер�
 **Почему:**
 - [FACT] Waterllama, Gentler Streak и WaterMinder получили Apple-награды и featuring и имеют сильные product pages. [INFERENCE] Вклад Apple в их рост, вероятно, значимый, но не измерен.
 - [FACT] Apple прямо называет «Localization» и «App Store product page» критериями featuring. Nomination подаётся минимум за 2 недели, лучше — до 3 месяцев.
-- [FACT] PL storefront не локализован конкурентами, а у Nuori уже есть польский язык.
+- [FACT] PL storefront не локализован конкурентами, а у Nerpa уже есть польский язык.
 - Канал не требует бюджета и работает после того, как ручной рекрутинг закончится.
 
 **Состав:**
@@ -495,7 +495,7 @@ Discovery идёт через Meta-видео («Abnehm-Präparate») и чер�
 **Почему не PH и не SEO первыми:** см. 6.1. SEO делается параллельно в минимальном объёме (1–3 страницы), потому что эффект отложен.
 
 **Что подтверждено:** паттерны каналов у конкурентов; критерии Apple; PL-разрыв в локализации.
-**Что неизвестно:** будет ли Nuori отобран Apple; объём PL-поиска; реакция сообществ на Nuori.
+**Что неизвестно:** будет ли Nerpa отобран Apple; объём PL-поиска; реакция сообществ на Nerpa.
 **Уверенность:** средняя. Логика согласуется с несколькими кейсами, но собственных данных нет.
 **Что делать основателю:** канал 1 — с этой недели; канал 2 — готовить параллельно и запускать к публичному релизу.
 
@@ -508,17 +508,17 @@ Discovery идёт через Meta-видео («Abnehm-Präparate») и чер�
 | # | Гипотеза | ICP и потребность | Канал | Message (тест) | Asset | CTA | Бюджет | Время фаундера [ESTIMATE] | Этап воронки | Метрика успеха | Стоп / продолжение | Если «+» / если «−» | Основание приоритета |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | **E1** | Без захвата и ясного сообщения ни один канал не измерим | Все | Сайт | 3 варианта H1 (раздел 8.6) | Лендинг с формой (email, сегмент, «откуда узнали») + кнопка TestFlight | «Join the beta» | $0 | 4–6 ч | Visit → signup | Форма работает; UTM по каналам | — (инфраструктура) | — | Аудит 2.4: захвата нет [FACT] |
-| **E2** | Текущие 12 тестировщиков покажут, что реально используется | 12 текущих | Личные сообщения + 15-мин созвоны | «Help me decide what Nuori should be» | Анкета из 6 вопросов + 5 созвонов (раздел 8.5) | Ответить / созвон | $0 | 5–7 ч | Activation, retention | ≥8 из 12 ответили; ≥5 созвонов | Если <5 ответов — сократить анкету до 2 вопросов | «+»: выделить используемую функцию. «−»: вывод «тестировщики не ICP» | Нулевая стоимость, данные уже есть |
+| **E2** | Текущие 12 тестировщиков покажут, что реально используется | 12 текущих | Личные сообщения + 15-мин созвоны | «Help me decide what Nerpa should be» | Анкета из 6 вопросов + 5 созвонов (раздел 8.5) | Ответить / созвон | $0 | 5–7 ч | Activation, retention | ≥8 из 12 ответили; ≥5 созвонов | Если <5 ответов — сократить анкету до 2 вопросов | «+»: выделить используемую функцию. «−»: вывод «тестировщики не ICP» | Нулевая стоимость, данные уже есть |
 | **E3** | ADHD-пользователи Watch хотят воду и лекарства «одним касанием» | A | Ответы на запросы в r/AppleWatch + посты, где разрешено | «Water and meds in one glance on your watch face. Built for ADHD brains that forget both.» (не «meds on your watch face»: это уже есть у Apple) | Комментарий с раскрытием («I'm the dev») + ссылка на лендинг | «Join the beta» | $0 | 3–4 ч в неделю | Discovery → signup → activation | ≥10 signup из сегмента A за 2 недели; ≥40% активированы на D3 | Стоп, если <3 signup после 10 ответов | «+»: делать ADHD-страницу и ASO. «−»: сегмент менее острый, проверить B / C | Тред r/AppleWatch [FACT]; страница Cadence [FACT] |
 | **E4** | GLP-1-пользователи Watch хотят «shot day + water» на запястье | B | r/Zepbound / r/Mounjaro (по правилам), FB-группы | «Shot day, water and protein — on your wrist. Shotsy for your Watch.» [HYPOTHESIS; осторожно с брендами препаратов] | Пост-вопрос «Would you use…?» + fake-door лендинг | «Join the beta» | $0 | 4 ч | Message → signup | ≥10 signup; ≥3 спонтанно упоминают Watch | Стоп, если комментарии — «Shotsy is enough» без интереса к Watch | «+»: добавить минимальный «shot day» в бету (ничего больше). «−»: GLP-1 не Watch-сегмент | Task 1; рост категории; реклама MyTherapy DE [FACT] |
-| **E5** | Возражение «vs Apple Health» снимается честным сравнением | A, C | Сайт / SEO | «When Apple Health is enough — and when it isn't» | Страница «Nuori vs Apple Health Medications» | «Try Nuori» | $0 | 4–6 ч | Message (возражение) | Время на странице и доля переходов в форму; использовать как ссылку в ответах E3 / E4 | Продолжить, если ≥1 из 5 собеседников говорит «понятно, чем отличается» | «+»: шаблон для «vs WaterMinder». «−»: отличие не воспринимается — пересмотреть продукт | Cadence-шаблон [FACT]; возражение в 2 тредах [FACT] |
-| **E6** | Готовность платить: one-time против подписки | Все signup | Лендинг или TestFlight-экран | «Nuori Pro: $X once» против «$Y / year» против «free + tip» | Fake-door экран (честно: «Pricing not live yet — want early access at this price?») | Выбрать вариант | $0 | 3–4 ч | Paywall | ≥30% выбирают платный вариант; распределение one-time / подписка | Нужно ≥20 ответов для вывода | «+»: внедрить выбранную модель. «−»: проверить другой сегмент, а не цену | Cadence (one-time), Pill Buddy (supporter), донаты $18 на 1000+ пользователей [FACT] |
-| **E7** | Founder story повышает отклик | D, затем все | X / Threads / Bluesky / Mastodon / LinkedIn | «I'm a student in Poland. I forget my meds and water, so I built a Watch app that fixes both in one tap.» (**только если это правда**; иначе — реальная причина, по которой основатель делает Nuori) | 8 постов за 4 недели (раздел 8.3) | «Beta link» | $0 | 2 ч в неделю | Discovery | ≥15 signup за 4 недели из соцсетей (UTM) | Продолжить, если ≥1 пост дал ≥5 signup | «+»: регулярность. «−»: оставить только для прессы | Söka (Mastodon), Pill Buddy, Shotsy [FACT] |
+| **E5** | Возражение «vs Apple Health» снимается честным сравнением | A, C | Сайт / SEO | «When Apple Health is enough — and when it isn't» | Страница «Nerpa vs Apple Health Medications» | «Try Nerpa» | $0 | 4–6 ч | Message (возражение) | Время на странице и доля переходов в форму; использовать как ссылку в ответах E3 / E4 | Продолжить, если ≥1 из 5 собеседников говорит «понятно, чем отличается» | «+»: шаблон для «vs WaterMinder». «−»: отличие не воспринимается — пересмотреть продукт | Cadence-шаблон [FACT]; возражение в 2 тредах [FACT] |
+| **E6** | Готовность платить: one-time против подписки | Все signup | Лендинг или TestFlight-экран | «Nerpa Pro: $X once» против «$Y / year» против «free + tip» | Fake-door экран (честно: «Pricing not live yet — want early access at this price?») | Выбрать вариант | $0 | 3–4 ч | Paywall | ≥30% выбирают платный вариант; распределение one-time / подписка | Нужно ≥20 ответов для вывода | «+»: внедрить выбранную модель. «−»: проверить другой сегмент, а не цену | Cadence (one-time), Pill Buddy (supporter), донаты $18 на 1000+ пользователей [FACT] |
+| **E7** | Founder story повышает отклик | D, затем все | X / Threads / Bluesky / Mastodon / LinkedIn | «I'm a student in Poland. I forget my meds and water, so I built a Watch app that fixes both in one tap.» (**только если это правда**; иначе — реальная причина, по которой основатель делает Nerpa) | 8 постов за 4 недели (раздел 8.3) | «Beta link» | $0 | 2 ч в неделю | Discovery | ≥15 signup за 4 недели из соцсетей (UTM) | Продолжить, если ≥1 пост дал ≥5 signup | «+»: регулярность. «−»: оставить только для прессы | Söka (Mastodon), Pill Buddy, Shotsy [FACT] |
 | **E8** | Короткое видео «2 секунды с запястья» понятнее текста | A, B | TikTok / Reels / Shorts | «Logging water + meds in 2 seconds on Apple Watch» | 6 вертикальных роликов по 10–20 с | «Link in bio → beta» | $0 | 4–6 ч | Discovery → visit | ≥1 ролик с ≥2× медианы просмотров аккаунта; ≥5 переходов | Стоп после 6 роликов без переходов | «+»: серия. «−»: закрыть канал | Waterllama нанимает под UGC [FACT]; эффективность [UNKNOWN] |
-| **E9** | PL ASO: польский title / subtitle даёт показы в PL | Польские пользователи | App Store (PL) | Например: «Nuori: woda i leki na zegarku» / «Przypomnienie o lekach i wodzie» [HYPOTHESIS] | Локализованный product page | Get | $0 | 3 ч | App Store → install | Impressions и Conversion Rate в App Store Connect (PL) против EN storefronts за 4 недели | Нужен публичный релиз | «+»: повторить для DE. «−»: PL не приоритет | PL-разрыв [FACT] |
+| **E9** | PL ASO: польский title / subtitle даёт показы в PL | Польские пользователи | App Store (PL) | Например: «Nerpa: woda i leki na zegarku» / «Przypomnienie o lekach i wodzie» [HYPOTHESIS] | Локализованный product page | Get | $0 | 3 ч | App Store → install | Impressions и Conversion Rate в App Store Connect (PL) против EN storefronts за 4 недели | Нужен публичный релиз | «+»: повторить для DE. «−»: PL не приоритет | PL-разрыв [FACT] |
 | **E10** | Apple featuring + indie-пресса дают пик загрузок | Общая | Apple / пресса | История фаундера + Watch-first | Nomination + press kit (1 страница, 5 скриншотов, видео) + 5 писем | — | $0 | 6–8 ч | Discovery | Ответ ≥1 издания; featuring (да / нет) | Разово | «+»: повторять на крупных апдейтах. «−»: повторить в «тихий сезон» (Söka) | Waterllama, Gentler, Pill Buddy [FACT] |
-| **E11** | r/AppHookup-раздача даёт отзывы и первые оценки | Охотники за скидками | Reddit | «[iOS] Nuori: water + meds on your Apple Watch [Pro → free with code]» | Пост + 50–100 промокодов | Код | $0 | 2 ч + ответы | Install → review | ≥10 отзывов в App Store; ≥5 запросов функций | Разово при релизе | «+»: повторять на мажорных апдейтах. «−»: аудитория не та | Cadence 67 / 88 [FACT] (но 12 оценок) |
-| **E12** | SEO-страница-инструмент начнёт давать показы | Intent-поиск | Сайт | См. кластеры 8.2 | 2 страницы: «vs Apple Health» (= E5) + «Apple Watch water + medication reminder setup guide» | «Try Nuori» | $0–15 | 6–8 ч | Discovery | Показы в Search Console через 8–12 недель | Оценить на 90-й день | «+»: +1 страница в месяц. «−»: SEO не приоритет | Cadence, WaterMinder [FACT]; эффективность [UNKNOWN] |
+| **E11** | r/AppHookup-раздача даёт отзывы и первые оценки | Охотники за скидками | Reddit | «[iOS] Nerpa: water + meds on your Apple Watch [Pro → free with code]» | Пост + 50–100 промокодов | Код | $0 | 2 ч + ответы | Install → review | ≥10 отзывов в App Store; ≥5 запросов функций | Разово при релизе | «+»: повторять на мажорных апдейтах. «−»: аудитория не та | Cadence 67 / 88 [FACT] (но 12 оценок) |
+| **E12** | SEO-страница-инструмент начнёт давать показы | Intent-поиск | Сайт | См. кластеры 8.2 | 2 страницы: «vs Apple Health» (= E5) + «Apple Watch water + medication reminder setup guide» | «Try Nerpa» | $0–15 | 6–8 ч | Discovery | Показы в Search Console через 8–12 недель | Оценить на 90-й день | «+»: +1 страница в месяц. «−»: SEO не приоритет | Cadence, WaterMinder [FACT]; эффективность [UNKNOWN] |
 | **E13** | Message-тест в Meta покажет, какой угол сильнее | A / B / C | Meta | 3 варианта (раздел 8.6) | 3 статичных креатива | «Learn more» | $60–100 | 3 ч | Message (CTR) | Разница CTR между вариантами, видимая на одинаковом бюджете | Только после релиза и E3 / E4 | «+»: использовать победителя в ASO. «−»: углы равны — решать качественно | Persona-тесты WaterMinder [FACT] |
 
 Product Hunt не входит в топ-13. Условия для запуска описаны ниже (8.1).
@@ -528,7 +528,7 @@ Product Hunt не входит в топ-13. Условия для запуск�
 Запускать PH **только** при выполнении всех условий [HYPOTHESIS, условия выбраны по кейсам 3.8]:
 1. Приложение в App Store (не TestFlight), есть ≥20 отзывов или оценок.
 2. Есть 3–5 цитат реальных пользователей из целевого сегмента (из E2–E4) для первого комментария и галереи.
-3. Есть список из 30–50 людей, которые **реально используют** Nuori и готовы оставить содержательный комментарий в день запуска. Не накрутка: PH и Söka фиксируют спам-аккаунты.
+3. Есть список из 30–50 людей, которые **реально используют** Nerpa и готовы оставить содержательный комментарий в день запуска. Не накрутка: PH и Söka фиксируют спам-аккаунты.
 4. Tagline проверен в E3 / E4 / E13 (не «water, calories and meds tracker»).
 5. Цель запуска сформулирована как credibility (бейдж, backlink, отзывы), а не как «первые 100 пользователей».
 
@@ -540,7 +540,7 @@ Asset: 4–5 изображений (запястье → complication → ув�
 
 | Кластер | Примеры страниц | Конкуренция [INFERENCE] | Приоритет |
 |---|---|---|---|
-| «vs / alternative» | «Nuori vs Apple Health Medications», «WaterMinder alternative with medication reminders» | Средняя: Cadence и Pillo уже пишут | **1** (= E5) |
+| «vs / alternative» | «Nerpa vs Apple Health Medications», «WaterMinder alternative with medication reminders» | Средняя: Cadence и Pillo уже пишут | **1** (= E5) |
 | Apple Watch how-to | «How to log water on Apple Watch (with and without an app)», «Medication reminders on Apple Watch: setup + complications» | Средняя: iGeeksBlog, PCRisk | **2** |
 | Сценарии сегментов | «Water and medication reminders for ADHD», «GLP-1 shot day checklist: water, protein, dose» | Нишевая | 3 (после E3 / E4) |
 | Польский | «Przypomnienie o lekach na Apple Watch», «Jak pić więcej wody — aplikacja na zegarek» | Вероятно, низкая [HYPOTHESIS] | 3 |
@@ -570,17 +570,17 @@ Asset: 4–5 изображений (запястье → complication → ув�
 2. **Мониторинг запросов.** Ежедневный поиск Reddit (за неделю): «medication reminder apple watch», «water reminder complication», «medisafe alternative», «forget to take meds adhd». Отвечать **по существу** первым: если Apple Health достаточно, сказать это. Затем: «Disclosure: I'm building an app for X — happy to add you to the beta».
 3. **Собственные посты** только там, где правила разрешают (r/iosapps, r/AppHookup — при релизе). В остальных местах — пост-вопрос без ссылки: «How do you remember both meds and water? What does your watch face look like?» Ответы — это исследование и источник DM.
 4. **DM-шаблон** (только тем, кто сам описал проблему):
-   > «Hi! Saw your comment about [forgetting meds / water on the watch]. I'm a solo dev building Nuori — one tap on the Apple Watch for water and meds, no account. Would you try the beta for 2 weeks and tell me honestly what's missing? No pressure if not.»
+   > «Hi! Saw your comment about [forgetting meds / water on the watch]. I'm a solo dev building Nerpa — one tap on the Apple Watch for water and meds, no account. Would you try the beta for 2 weeks and tell me honestly what's missing? No pressure if not.»
 5. **Квалификация в форме:** Watch есть? Принимаете лекарства ежедневно? Сколько? Чем пользуетесь сейчас (Health / приложение / ничего)? → отбирать ICP, а не всех подряд.
 6. **Цель:** 25–50 signup, из них ≥60% — сегменты A / B / C. Друзья и разработчики идут отдельным списком.
 
 ### 8.5. Отзывы и кейсы от текущих 12 тестировщиков
 
 1. **Анкета (5 минут)** в TestFlight-описании и в личном сообщении:
-   1. Что вы залогировали в Nuori за последние 7 дней (вода / лекарства / калории / ничего)?
+   1. Что вы залогировали в Nerpa за последние 7 дней (вода / лекарства / калории / ничего)?
    2. Откуда чаще — с часов, с телефона, из уведомления, из виджета?
-   3. Если бы Nuori завтра исчез, что бы вы использовали вместо?
-   4. Пользовались ли Apple Health Medications? Чем Nuori лучше или хуже?
+   3. Если бы Nerpa завтра исчез, что бы вы использовали вместо?
+   4. Пользовались ли Apple Health Medications? Чем Nerpa лучше или хуже?
    5. Одной фразой: для кого это приложение?
    6. Заплатили бы вы? Если да, что выбрали бы: $X один раз, $Y в год или чаевые?
 2. **5 созвонов по 15 минут** с самыми активными. Попросить показать watch face и последний лог (наблюдение > мнение).
@@ -599,7 +599,7 @@ Asset: 4–5 изображений (запястье → complication → ув�
 
 **B. GLP-1 Watch companion (сегмент B)** — осторожно с брендами препаратов и медицинскими claims.
 - Landing H1: «Shot day, water, and doses — on your Apple Watch.»
-- Sub: «The trackers you love live on your phone. Nuori puts today's essentials on your wrist.»
+- Sub: «The trackers you love live on your phone. Nerpa puts today's essentials on your wrist.»
 - Пост-вопрос: «GLP-1 folks with an Apple Watch: what do you check on shot day? I'm building a watch-first companion and want to get it right.»
 
 **C. «Simple, no subscription, private» (сегмент C)**
@@ -615,7 +615,7 @@ Asset: 4–5 изображений (запястье → complication → ув�
 
 **Сводный вывод по разделу 8:**
 - **Что подтверждено:** каждый эксперимент опирается на механику, которая наблюдалась у конкурентов или в сообществах (колонка «Основание приоритета»).
-- **Что неизвестно:** все пороги успеха — гипотезы; реакция конкретных сообществ на Nuori; ограничения самопромо.
+- **Что неизвестно:** все пороги успеха — гипотезы; реакция конкретных сообществ на Nerpa; ограничения самопромо.
 - **Уверенность:** средняя в порядке экспериментов (сначала инфраструктура и свои данные, потом рекрутинг, потом релизные каналы); низкая в порогах.
 - **Что делать основателю:** E1 и E2 — на этой неделе; E3–E6 — следующие две недели; E9–E11 — к публичному релизу; E12–E13 — после.
 
