@@ -1,314 +1,6 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "+%lld ml" : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld ml"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld мл"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+%lld мл"
-          }
-        }
-      }
-    },
-    "Add %lld milliliters of water" : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dodaj %lld mililitrów wody"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Добавить %lld миллилитров воды"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Додати %lld мілілітрів води"
-          }
-        }
-      }
-    },
-    "Add Amount" : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dodaj ilość"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Добавить объём"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Додати обсяг"
-          }
-        }
-      }
-    },
-    "Buttons for logging water on Today and Apple Watch. Swipe to remove, hold and drag to reorder." : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przyciski do zapisywania wody na ekranie Dziś i na Apple Watch. Przesuń, aby usunąć; przytrzymaj i przeciągnij, aby zmienić kolejność."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Кнопки для записи воды на экране «Сегодня» и на Apple Watch. Смахните, чтобы удалить; удерживайте и перетащите, чтобы изменить порядок."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Кнопки для запису води на екрані «Сьогодні» та на Apple Watch. Посуньте, щоб видалити; утримуйте й перетягніть, щоб змінити порядок."
-          }
-        }
-      }
-    },
-    "Can't Save Amount" : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nie można zapisać ilości"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не удалось сохранить объём"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Не вдалося зберегти обсяг"
-          }
-        }
-      }
-    },
-    "Edit Amount" : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Edytuj ilość"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Изменить объём"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Змінити обсяг"
-          }
-        }
-      }
-    },
-    "Edit quick-add amount, %lld milliliters" : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Edytuj ilość szybkiego dodawania, %lld mililitrów"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Изменить объём быстрого добавления, %lld миллилитров"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Змінити обсяг швидкого додавання, %lld мілілітрів"
-          }
-        }
-      }
-    },
-    "Enter an amount from %lld to %lld ml." : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wpisz ilość od %lld do %lld ml."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Введите объём от %lld до %lld мл."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Введіть обсяг від %lld до %lld мл."
-          }
-        }
-      }
-    },
-    "From %lld to %lld ml." : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Od %lld do %lld ml."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "От %lld до %lld мл."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Від %lld до %lld мл."
-          }
-        }
-      }
-    },
-    "OK" : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
-          }
-        }
-      }
-    },
-    "Quick Add" : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Szybkie dodawanie"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Быстрое добавление"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Швидке додавання"
-          }
-        }
-      }
-    },
-    "Quick Add holds up to %lld amounts." : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Szybkie dodawanie mieści maksymalnie %lld ilości."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "В быстром добавлении может быть не больше %lld значений."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "У швидкому додаванні може бути не більше %lld значень."
-          }
-        }
-      }
-    },
-    "Tap a quick-add amount above to log your first drink." : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stuknij ilość powyżej, aby zapisać pierwszy napój."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Нажмите объём выше, чтобы записать первый напиток."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Натисніть обсяг вище, щоб записати перший напій."
-          }
-        }
-      }
-    },
-    "This amount is already in Quick Add." : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ta ilość jest już w szybkim dodawaniu."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Этот объём уже есть в быстром добавлении."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Цей обсяг уже є у швидкому додаванні."
-          }
-        }
-      }
-    },
     "—" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -1277,6 +969,29 @@
         }
       }
     },
+    "+%lld ml" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld ml"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld мл"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld мл"
+          }
+        }
+      }
+    },
     "≈ %@ glasses" : {
 
     },
@@ -1510,6 +1225,29 @@
         }
       }
     },
+    "Add %lld milliliters of water" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dodaj %lld mililitrów wody"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить %lld миллилитров воды"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Додати %lld мілілітрів води"
+          }
+        }
+      }
+    },
     "Add a medication reminder" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -1551,6 +1289,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Додайте ліки, щоб отримувати нагадування."
+          }
+        }
+      }
+    },
+    "Add Amount" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dodaj ilość"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить объём"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Додати обсяг"
           }
         }
       }
@@ -2069,6 +1830,28 @@
         }
       }
     },
+    "Buttons for logging water on Today and Apple Watch. Swipe to remove, hold and drag to reorder." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przyciski do zapisywania wody na ekranie Dziś i na Apple Watch. Przesuń, aby usunąć; przytrzymaj i przeciągnij, aby zmienić kolejność."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кнопки для записи воды на экране «Сегодня» и на Apple Watch. Смахните, чтобы удалить; удерживайте и перетащите, чтобы изменить порядок."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кнопки для запису води на екрані «Сьогодні» та на Apple Watch. Посуньте, щоб видалити; утримуйте й перетягніть, щоб змінити порядок."
+          }
+        }
+      }
+    },
     "Calendar" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2157,6 +1940,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Калорії (ккал)"
+          }
+        }
+      }
+    },
+    "Can't Save Amount" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie można zapisać ilości"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось сохранить объём"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося зберегти обсяг"
           }
         }
       }
@@ -2844,6 +2650,29 @@
         }
       }
     },
+    "Edit Amount" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytuj ilość"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить объём"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Змінити обсяг"
+          }
+        }
+      }
+    },
     "Edit Drink" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2909,6 +2738,52 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Змінити ліки"
+          }
+        }
+      }
+    },
+    "Edit quick-add amount, %lld milliliters" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edytuj ilość szybkiego dodawania, %lld mililitrów"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить объём быстрого добавления, %lld миллилитров"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Змінити обсяг швидкого додавання, %lld мілілітрів"
+          }
+        }
+      }
+    },
+    "Enter an amount from %lld to %lld ml." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wpisz ilość od %lld do %lld ml."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите объём от %lld до %lld мл."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введіть обсяг від %lld до %lld мл."
           }
         }
       }
@@ -3245,6 +3120,39 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Їжа"
+          }
+        }
+      }
+    },
+    "From %@ to %@ ml." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "From %1$@ to %2$@ ml."
+          }
+        }
+      }
+    },
+    "From %lld to %lld ml." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Od %lld do %lld ml."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "От %lld до %lld мл."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Від %lld до %lld мл."
           }
         }
       }
@@ -3717,6 +3625,118 @@
         }
       }
     },
+    "Nerpa" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa"
+          }
+        }
+      }
+    },
+    "Nerpa only reminds you about medications you add yourself. It does not give medical advice." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa przypomina tylko o lekach dodanych przez Ciebie. Aplikacja nie udziela porad medycznych."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa напоминает только о лекарствах, которые вы добавили сами. Приложение не даёт медицинских рекомендаций."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa нагадує лише про ліки, які ви додали самі. Застосунок не надає медичних порад."
+          }
+        }
+      }
+    },
+    "Nerpa reminds you about medications and hydration you configure. It does not provide medical advice." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa przypomina o lekach i wodzie zgodnie z Twoimi ustawieniami. Nie udziela porad medycznych."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa напоминает о лекарствах и воде так, как вы настроили. Приложение не даёт медицинских рекомендаций."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa нагадує про ліки та воду так, як ви налаштували. Застосунок не надає медичних порад."
+          }
+        }
+      }
+    },
+    "Nerpa saves water and calories you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa zapisuje wodę i kalorie w aplikacji Zdrowie i osobno pokazuje dane z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa сохраняет записанные воду и калории в «Здоровье» и отдельно показывает данные других приложений. Доступ можно изменить в приложении «Здоровье»."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa зберігає записані воду й калорії у «Здоров'я» та окремо показує дані інших програм. Доступ можна змінити в програмі «Здоров'я»."
+          }
+        }
+      }
+    },
+    "Nerpa saves water you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa zapisuje wodę w aplikacji Zdrowie i osobno pokazuje ilości z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa сохраняет записанную воду в «Здоровье» и отдельно показывает то, что записали другие приложения. Доступ можно изменить в приложении «Здоровье»."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nerpa зберігає записану воду в «Здоров'ї» і окремо показує те, що записали інші застосунки. Доступ можна змінити в застосунку «Здоров'я»."
+          }
+        }
+      }
+    },
     "New Medication" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -4185,118 +4205,6 @@
         }
       }
     },
-    "Nerpa" : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa"
-          }
-        }
-      }
-    },
-    "Nerpa only reminds you about medications you add yourself. It does not give medical advice." : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa przypomina tylko o lekach dodanych przez Ciebie. Aplikacja nie udziela porad medycznych."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa напоминает только о лекарствах, которые вы добавили сами. Приложение не даёт медицинских рекомендаций."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa нагадує лише про ліки, які ви додали самі. Застосунок не надає медичних порад."
-          }
-        }
-      }
-    },
-    "Nerpa reminds you about medications and hydration you configure. It does not provide medical advice." : {
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa przypomina o lekach i wodzie zgodnie z Twoimi ustawieniami. Nie udziela porad medycznych."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa напоминает о лекарствах и воде так, как вы настроили. Приложение не даёт медицинских рекомендаций."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa нагадує про ліки та воду так, як ви налаштували. Застосунок не надає медичних порад."
-          }
-        }
-      }
-    },
-    "Nerpa saves water and calories you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa zapisuje wodę i kalorie w aplikacji Zdrowie i osobno pokazuje dane z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa сохраняет записанные воду и калории в «Здоровье» и отдельно показывает данные других приложений. Доступ можно изменить в приложении «Здоровье»."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa зберігає записані воду й калорії у «Здоров'я» та окремо показує дані інших програм. Доступ можна змінити в програмі «Здоров'я»."
-          }
-        }
-      }
-    },
-    "Nerpa saves water you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa zapisuje wodę w aplikacji Zdrowie i osobno pokazuje ilości z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa сохраняет записанную воду в «Здоровье» и отдельно показывает то, что записали другие приложения. Доступ можно изменить в приложении «Здоровье»."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nerpa зберігає записану воду в «Здоров'ї» і окремо показує те, що записали інші застосунки. Доступ можна змінити в застосунку «Здоров'я»."
-          }
-        }
-      }
-    },
     "now" : {
       "localizations" : {
         "pl" : {
@@ -4416,6 +4324,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "з %@ л · 64%%"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
           }
         }
       }
@@ -4736,6 +4667,51 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Швидке додавання"
+          }
+        }
+      }
+    },
+    "Quick Add" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szybkie dodawanie"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Быстрое добавление"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Швидке додавання"
+          }
+        }
+      }
+    },
+    "Quick Add holds up to %lld amounts." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szybkie dodawanie mieści maksymalnie %lld ilości."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В быстром добавлении может быть не больше %lld значений."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У швидкому додаванні може бути не більше %lld значень."
           }
         }
       }
@@ -5290,6 +5266,51 @@
         }
       }
     },
+    "Tap a quick-add amount above to log your first drink." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stuknij ilość powyżej, aby zapisać pierwszy napój."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите объём выше, чтобы записать первый напиток."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Натисніть обсяг вище, щоб записати перший напій."
+          }
+        }
+      }
+    },
+    "This amount is already in Quick Add." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ta ilość jest już w szybkim dodawaniu."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Этот объём уже есть в быстром добавлении."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цей обсяг уже є у швидкому додаванні."
+          }
+        }
+      }
+    },
     "This permanently removes drinks, food, medications, presets and reminder settings on this device. Your Apple Watch will receive the deletions." : {
       "localizations" : {
         "pl" : {
@@ -5434,7 +5455,6 @@
       }
     },
     "Undo" : {
-      "extractionState" : "stale",
       "localizations" : {
         "pl" : {
           "stringUnit" : {

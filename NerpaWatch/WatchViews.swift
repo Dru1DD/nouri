@@ -292,15 +292,16 @@ private struct AddButton: View {
                     .font(.system(.title3, design: .rounded, weight: .semibold).monospacedDigit())
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
+                    .foregroundStyle(.white)
                 Spacer()
                 Text(unit)
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
+                    .font(.footnote.weight(.medium))
+                    .foregroundStyle(.white.opacity(0.85))
             }
             .padding(.horizontal, 4)
         }
         .buttonStyle(.bordered)
-        .tint(tint)
+        .tint(tint)  // tinted text on the tinted fill reads poorly, so labels are white
         .accessibilityLabel(a11yLabel)
     }
 }
@@ -370,6 +371,7 @@ private struct CrownAmountLink: View {
             CrownAmountView(unit: unit, tint: tint, amount: start, range: range, step: step, add: add)
         } label: {
             Label("Custom amount", systemImage: "digitalcrown.arrow.clockwise")
+                .foregroundStyle(.white)
         }
         .buttonStyle(.bordered)
         .tint(tint)
