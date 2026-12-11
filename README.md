@@ -1,6 +1,6 @@
-# Nouri
+# Nerpa
 
-A small daily health tracker for iPhone and Apple Watch. Nouri tracks water and medication reminders (calorie code is kept but hidden in 1.0.3). Logging an entry should take a couple of seconds.
+A small daily health tracker for iPhone and Apple Watch. Nerpa tracks water and medication reminders (calorie code is kept but hidden in 1.0.3). Logging an entry should take a couple of seconds.
 
 - iPhone: Today dashboard with quick-add, medications, hydration activity dashboard, month calendar with day log and settings (Quick Add amounts: up to four, 10–2000 ml, synced to the Watch; hydration reminders with night quiet hours and a midday break, appearance, export, delete-all).
 - Apple Watch: Today rings with corner quick-add (your Quick Add amounts; the first three sit in the corners, a fourth below the fold), Digital Crown custom amounts, and today's doses with Taken/Skip.
@@ -14,30 +14,30 @@ The app uses only Apple frameworks: SwiftUI, SwiftData, HealthKit, WidgetKit, Wa
 Requirements: Xcode 26+, the iOS 26 simulator, and the watchOS 26 simulator (`xcodebuild -downloadPlatform watchOS`).
 
 ```sh
-open Nouri.xcodeproj            # scheme "Nouri" (iPhone + embedded Watch app), "NouriWatch"
+open Nerpa.xcodeproj            # scheme "Nerpa" (iPhone + embedded Watch app), "NerpaWatch"
 
 # Domain/unit tests: fast, run on macOS, no simulator needed
-cd NouriKit && swift test
+cd NerpaKit && swift test
 
 # Everything, including UI tests
-xcodebuild test -project Nouri.xcodeproj -scheme Nouri -destination 'platform=iOS Simulator,name=iPhone 17'
+xcodebuild test -project Nerpa.xcodeproj -scheme Nerpa -destination 'platform=iOS Simulator,name=iPhone 17'
 ```
 
-The project is generated from `project.yml` with [XcodeGen](https://github.com/yonaskolb/XcodeGen). The generated `Nouri.xcodeproj` is committed, so you only need XcodeGen (`brew install xcodegen && xcodegen generate`) if you change targets or settings. XcodeGen is a development tool only and is not an app dependency.
+The project is generated from `project.yml` with [XcodeGen](https://github.com/yonaskolb/XcodeGen). The generated `Nerpa.xcodeproj` is committed, so you only need XcodeGen (`brew install xcodegen && xcodegen generate`) if you change targets or settings. XcodeGen is a development tool only and is not an app dependency.
 
 Git hooks (no Node/Husky): `brew install lefthook && lefthook install`, or `scripts/install-hooks.sh`. `commit-msg` checks Conventional Commits; `pre-commit` runs `swift test`; `pre-push` builds the iOS app. GitHub Actions is not used for 1.0.3.
 
-To run on a device, set your `DEVELOPMENT_TEAM` in `project.yml`. Then register the App Group `group.com.dru1dd.nouri` (or rename it in `project.yml` and `NouriStore.appGroup`) and enable HealthKit.
+To run on a device, set your `DEVELOPMENT_TEAM` in `project.yml`. Then register the App Group `group.com.dru1dd.nouri` (bundle IDs and App Group intentionally keep the legacy `nouri` identifiers: they tie builds to the existing App Store Connect record and testers' data) (or rename it in `project.yml` and `NerpaStore.appGroup`) and enable HealthKit.
 
 ## Architecture
 
 ```text
-NouriKit/                     Swift package: everything shared by iPhone, Watch and widgets
+NerpaKit/                     Swift package: everything shared by iPhone, Watch and widgets
   Domain/                     Pure value types and rules (no frameworks beyond Foundation)
     MedicationSchedule.swift  TimeOfDay, schedule → DoseOccurrence, DoseStatus
     DaySummary.swift          Daily totals, progress, activity feed, HydrationStats
     Beverage.swift, Formatting.swift
-  Persistence/                SwiftData @Models + NouriStore (the only SwiftData user)
+  Persistence/                SwiftData @Models + NerpaStore (the only SwiftData user)
   Sync/                       SyncRecord wire format, SyncEngine, WatchConnectivity transport
   Reminders/                  ReminderPlanner, HydrationReminderPlanner, ReminderScheduler
   Health/                     HealthService protocol + HealthKitService (iOS)
@@ -45,14 +45,14 @@ NouriKit/                     Swift package: everything shared by iPhone, Watch 
   App/AddWaterIntent.swift    AppIntent for widgets / Shortcuts (store fallback if the app isn't running)
   Domain/Appearance.swift     Palette presets for rings
   UI/TodayRings.swift         Dual / single progress rings
-Nouri/                        iPhone app: App/AppDelegate wiring + SwiftUI views
-NouriWatch/                   Watch app: quick actions + medications
+Nerpa/                        iPhone app: App/AppDelegate wiring + SwiftUI views
+NerpaWatch/                   Watch app: quick actions + medications
 Widgets/                      One widget source set, compiled into both widget extensions
-NouriUITests/                 Critical-flow UI tests
+NerpaUITests/                 Critical-flow UI tests
 ```
 
 **Data flow.** A view (or widget intent / notification action) calls an intent on `AppModel`, for example `addFluid(250)`. `AppModel` then:
-1. writes through `NouriStore`, which returns a `SyncRecord`,
+1. writes through `NerpaStore`, which returns a `SyncRecord`,
 2. publishes the record to the paired device,
 3. mirrors it to HealthKit (iPhone),
 4. reschedules reminders (medication and hydration),
@@ -62,7 +62,7 @@ Views contain no business logic and never query SwiftData. Both apps use the sam
 
 ## Persistence decision
 
-Nouri keeps **SwiftData** as the local store, behind `NouriStore`:
+Nerpa keeps **SwiftData** as the local store, behind `NerpaStore`:
 
 - App Group `group.com.dru1dd.nouri` shares one store between the iPhone app and iOS widgets (Watch has its own container with the same group ID on-device).
 - Soft deletes + `updatedAt` support LWW sync and CloudKit-compatible schemas later (defaults on attributes, no unique constraints).
@@ -75,7 +75,7 @@ Interval + quiet hours (defaults: every 2 hours, quiet 22:00–08:00). The first
 
 ## Interactive widgets
 
-Home Screen hydration buttons use `AddWaterIntent` (`AppIntent`). If the app process is running, the write goes through `AppModel` (Watch sync + HealthKit + timeline reload). If not, the widget writes `NouriStore` in the App Group and reloads timelines; Watch sync and Health export happen the next time you open the iPhone app.
+Home Screen hydration buttons use `AddWaterIntent` (`AppIntent`). If the app process is running, the write goes through `AppModel` (Watch sync + HealthKit + timeline reload). If not, the widget writes `NerpaStore` in the App Group and reloads timelines; Watch sync and Health export happen the next time you open the iPhone app.
 
 ## Data model
 
@@ -106,8 +106,8 @@ English (source), Russian, Ukrainian and Polish via String Catalogs. New UI stri
 
 ## Tests
 
-- `NouriKit/Tests` (Swift Testing, run on macOS): hydration, calories, schedules, reminders (dose + hydration), store, sync, AppModel (undo, edit, delete-all, reminder settings), HydrationStats.
-- `NouriUITests`: quick-add, undo, edit water/food, swipe-delete undo, medications, activity dashboard.
+- `NerpaKit/Tests` (Swift Testing, run on macOS): hydration, calories, schedules, reminders (dose + hydration), store, sync, AppModel (undo, edit, delete-all, reminder settings), HydrationStats.
+- `NerpaUITests`: quick-add, undo, edit water/food, swipe-delete undo, medications, activity dashboard.
 
 ## Known limitations
 

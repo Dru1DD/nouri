@@ -8,7 +8,7 @@ commit-msg:
 
 pre-commit:
   commands:
-    nourikit:
+    nerpakit:
       run: scripts/githooks/pre-commit
 
 pre-push:

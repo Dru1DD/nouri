@@ -3106,24 +3106,24 @@
         }
       }
     },
-    "Export creates a JSON file on this device. Delete All removes Nouri data on iPhone and syncs deletions to Apple Watch." : {
+    "Export creates a JSON file on this device. Delete All removes Nerpa data on iPhone and syncs deletions to Apple Watch." : {
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eksport tworzy plik JSON na tym urządzeniu. Usuń wszystko kasuje dane Nouri na iPhonie i synchronizuje usunięcie z Apple Watch."
+            "value" : "Eksport tworzy plik JSON na tym urządzeniu. Usuń wszystko kasuje dane Nerpa na iPhonie i synchronizuje usunięcie z Apple Watch."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Экспорт создаёт JSON-файл на этом устройстве. «Удалить всё» стирает данные Nouri на iPhone и синхронизирует удаление с Apple Watch."
+            "value" : "Экспорт создаёт JSON-файл на этом устройстве. «Удалить всё» стирает данные Nerpa на iPhone и синхронизирует удаление с Apple Watch."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Експорт створює JSON-файл на цьому пристрої. «Видалити все» стирає дані Nouri на iPhone і синхронізує видалення з Apple Watch."
+            "value" : "Експорт створює JSON-файл на цьому пристрої. «Видалити все» стирає дані Nerpa на iPhone і синхронізує видалення з Apple Watch."
           }
         }
       }
@@ -3488,25 +3488,25 @@
         }
       }
     },
-    "Long-press the Home Screen, tap Edit → Add Widget, then pick Nouri: Water Tracker → Today." : {
+    "Long-press the Home Screen, tap Edit → Add Widget, then pick Nerpa → Today." : {
       "extractionState" : "stale",
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przytrzymaj ekran początkowy, stuknij Edycja → Dodaj widżet, a potem wybierz Nouri: Water Tracker → Dziś."
+            "value" : "Przytrzymaj ekran początkowy, stuknij Edycja → Dodaj widżet, a potem wybierz Nerpa → Dziś."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Удерживайте палец на экране «Домой», нажмите «Изменить» → «Добавить виджет» и выберите Nouri: Water Tracker → «Сегодня»."
+            "value" : "Удерживайте палец на экране «Домой», нажмите «Изменить» → «Добавить виджет» и выберите Nerpa → «Сегодня»."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Утримуйте палець на екрані «Дім», натисніть «Змінити» → «Додати віджет» і виберіть Nouri: Water Tracker → «Сьогодні»."
+            "value" : "Утримуйте палець на екрані «Дім», натисніть «Змінити» → «Додати віджет» і виберіть Nerpa → «Сьогодні»."
           }
         }
       }
@@ -4185,114 +4185,114 @@
         }
       }
     },
-    "Nouri: Water Tracker" : {
+    "Nerpa" : {
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri: Water Tracker"
+            "value" : "Nerpa"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri: Water Tracker"
+            "value" : "Nerpa"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri: Water Tracker"
+            "value" : "Nerpa"
           }
         }
       }
     },
-    "Nouri only reminds you about medications you add yourself. It does not give medical advice." : {
+    "Nerpa only reminds you about medications you add yourself. It does not give medical advice." : {
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri przypomina tylko o lekach dodanych przez Ciebie. Aplikacja nie udziela porad medycznych."
+            "value" : "Nerpa przypomina tylko o lekach dodanych przez Ciebie. Aplikacja nie udziela porad medycznych."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri напоминает только о лекарствах, которые вы добавили сами. Приложение не даёт медицинских рекомендаций."
+            "value" : "Nerpa напоминает только о лекарствах, которые вы добавили сами. Приложение не даёт медицинских рекомендаций."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri нагадує лише про ліки, які ви додали самі. Застосунок не надає медичних порад."
+            "value" : "Nerpa нагадує лише про ліки, які ви додали самі. Застосунок не надає медичних порад."
           }
         }
       }
     },
-    "Nouri reminds you about medications and hydration you configure. It does not provide medical advice." : {
+    "Nerpa reminds you about medications and hydration you configure. It does not provide medical advice." : {
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri przypomina o lekach i wodzie zgodnie z Twoimi ustawieniami. Nie udziela porad medycznych."
+            "value" : "Nerpa przypomina o lekach i wodzie zgodnie z Twoimi ustawieniami. Nie udziela porad medycznych."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri напоминает о лекарствах и воде так, как вы настроили. Приложение не даёт медицинских рекомендаций."
+            "value" : "Nerpa напоминает о лекарствах и воде так, как вы настроили. Приложение не даёт медицинских рекомендаций."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri нагадує про ліки та воду так, як ви налаштували. Застосунок не надає медичних порад."
+            "value" : "Nerpa нагадує про ліки та воду так, як ви налаштували. Застосунок не надає медичних порад."
           }
         }
       }
     },
-    "Nouri saves water and calories you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
+    "Nerpa saves water and calories you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
       "extractionState" : "stale",
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri zapisuje wodę i kalorie w aplikacji Zdrowie i osobno pokazuje dane z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie."
+            "value" : "Nerpa zapisuje wodę i kalorie w aplikacji Zdrowie i osobno pokazuje dane z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri сохраняет записанные воду и калории в «Здоровье» и отдельно показывает данные других приложений. Доступ можно изменить в приложении «Здоровье»."
+            "value" : "Nerpa сохраняет записанные воду и калории в «Здоровье» и отдельно показывает данные других приложений. Доступ можно изменить в приложении «Здоровье»."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri зберігає записані воду й калорії у «Здоров'я» та окремо показує дані інших програм. Доступ можна змінити в програмі «Здоров'я»."
+            "value" : "Nerpa зберігає записані воду й калорії у «Здоров'я» та окремо показує дані інших програм. Доступ можна змінити в програмі «Здоров'я»."
           }
         }
       }
     },
-    "Nouri saves water you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
+    "Nerpa saves water you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app." : {
       "extractionState" : "stale",
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri zapisuje wodę w aplikacji Zdrowie i osobno pokazuje ilości z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie."
+            "value" : "Nerpa zapisuje wodę w aplikacji Zdrowie i osobno pokazuje ilości z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri сохраняет записанную воду в «Здоровье» и отдельно показывает то, что записали другие приложения. Доступ можно изменить в приложении «Здоровье»."
+            "value" : "Nerpa сохраняет записанную воду в «Здоровье» и отдельно показывает то, что записали другие приложения. Доступ можно изменить в приложении «Здоровье»."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouri зберігає записану воду в «Здоров'ї» і окремо показує те, що записали інші застосунки. Доступ можна змінити в застосунку «Здоров'я»."
+            "value" : "Nerpa зберігає записану воду в «Здоров'ї» і окремо показує те, що записали інші застосунки. Доступ можна змінити в застосунку «Здоров'я»."
           }
         }
       }
@@ -4420,25 +4420,25 @@
         }
       }
     },
-    "On Apple Watch, add the Nouri Hydration and Medications complications to your watch face." : {
+    "On Apple Watch, add the Nerpa Hydration and Medications complications to your watch face." : {
       "extractionState" : "stale",
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Na Apple Watch dodaj do tarczy komplikacje Nouri Nawodnienie i Leki."
+            "value" : "Na Apple Watch dodaj do tarczy komplikacje Nerpa Nawodnienie i Leki."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На Apple Watch добавьте на циферблат расширения Nouri «Вода» и «Лекарства»."
+            "value" : "На Apple Watch добавьте на циферблат расширения Nerpa «Вода» и «Лекарства»."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На Apple Watch додайте на циферблат ускладнення Nouri «Вода» і «Ліки»."
+            "value" : "На Apple Watch додайте на циферблат ускладнення Nerpa «Вода» і «Ліки»."
           }
         }
       }
@@ -4534,24 +4534,24 @@
         }
       }
     },
-    "Only samples Nouri created are removed. Data from other apps is left alone." : {
+    "Only samples Nerpa created are removed. Data from other apps is left alone." : {
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Usuwane są tylko wpisy utworzone przez Nouri. Dane z innych aplikacji pozostają nietknięte."
+            "value" : "Usuwane są tylko wpisy utworzone przez Nerpa. Dane z innych aplikacji pozostają nietknięte."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Удаляются только записи, созданные Nouri. Данные других приложений не затрагиваются."
+            "value" : "Удаляются только записи, созданные Nerpa. Данные других приложений не затрагиваются."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Видаляються лише записи, створені Nouri. Дані інших застосунків не зачіпаються."
+            "value" : "Видаляються лише записи, створені Nerpa. Дані інших застосунків не зачіпаються."
           }
         }
       }
@@ -4602,25 +4602,25 @@
         }
       }
     },
-    "Optional. Nouri only reminds you about what you add yourself." : {
+    "Optional. Nerpa only reminds you about what you add yourself." : {
       "extractionState" : "stale",
       "localizations" : {
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opcjonalnie. Nouri przypomina tylko o tym, co sam dodasz."
+            "value" : "Opcjonalnie. Nerpa przypomina tylko o tym, co sam dodasz."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Необязательно. Nouri напоминает только о том, что вы добавили сами."
+            "value" : "Необязательно. Nerpa напоминает только о том, что вы добавили сами."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Необов'язково. Nouri нагадує лише про те, що ви додали самі."
+            "value" : "Необов'язково. Nerpa нагадує лише про те, що ви додали самі."
           }
         }
       }
