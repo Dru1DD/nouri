@@ -1,4 +1,4 @@
-name: Nouri
+name: Nerpa
 options:
   bundleIdPrefix: com.dru1dd
   deploymentTarget:
@@ -9,8 +9,8 @@ options:
 settings:
   base:
     SWIFT_VERSION: "6.0"
-    MARKETING_VERSION: "1.0.4"
-    CURRENT_PROJECT_VERSION: "3"
+    MARKETING_VERSION: "1.0.5"
+    CURRENT_PROJECT_VERSION: "4"
     DEVELOPMENT_TEAM: ""
     CODE_SIGN_STYLE: Automatic
     SWIFT_TREAT_WARNINGS_AS_ERRORS: NO
@@ -18,35 +18,35 @@ settings:
     ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: YES
     LOCALIZATION_PREFERS_STRING_CATALOGS: YES
 packages:
-  NouriKit:
-    path: NouriKit
+  NerpaKit:
+    path: NerpaKit
 
 targets:
-  Nouri:
+  Nerpa:
     type: application
     platform: iOS
-    sources: [Nouri, Localization]
+    sources: [Nerpa, Localization]
     dependencies:
-      - package: NouriKit
-      - target: NouriWidgets
-      - target: NouriWatch
+      - package: NerpaKit
+      - target: NerpaWidgets
+      - target: NerpaWatch
     entitlements:
-      path: Nouri/Nouri.entitlements
+      path: Nerpa/Nerpa.entitlements
       properties:
         com.apple.developer.healthkit: true
         com.apple.developer.healthkit.access: []
         com.apple.security.application-groups: [group.com.dru1dd.nouri]
     info:
-      path: Nouri/Info.plist
+      path: Nerpa/Info.plist
       properties:
-        CFBundleDisplayName: "Nouri: Water Tracker"
+        CFBundleDisplayName: "Nerpa"
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
         UIApplicationSupportsIndirectInputEvents: true
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
-        NSHealthShareUsageDescription: "Nouri reads water and dietary energy logged by other apps to show them next to your own entries."
-        NSHealthUpdateUsageDescription: "Nouri saves the water and calories you log to Apple Health."
+        NSHealthShareUsageDescription: "Nerpa reads water and dietary energy logged by other apps to show them next to your own entries."
+        NSHealthUpdateUsageDescription: "Nerpa saves the water and calories you log to Apple Health."
         UIBackgroundModes: [fetch]
         BGTaskSchedulerPermittedIdentifiers: [com.dru1dd.nouri.reminders]
         ITSAppUsesNonExemptEncryption: false
@@ -55,21 +55,21 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.dru1dd.nouri
         TARGETED_DEVICE_FAMILY: "1"
 
-  NouriWatch:
+  NerpaWatch:
     type: application
     platform: watchOS
-    sources: [NouriWatch, Localization]
+    sources: [NerpaWatch, Localization]
     dependencies:
-      - package: NouriKit
-      - target: NouriWatchWidgets
+      - package: NerpaKit
+      - target: NerpaWatchWidgets
     entitlements:
-      path: NouriWatch/NouriWatch.entitlements
+      path: NerpaWatch/NerpaWatch.entitlements
       properties:
         com.apple.security.application-groups: [group.com.dru1dd.nouri]
     info:
-      path: NouriWatch/Info.plist
+      path: NerpaWatch/Info.plist
       properties:
-        CFBundleDisplayName: "Nouri: Water Tracker"
+        CFBundleDisplayName: "Nerpa"
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         WKApplication: true
@@ -78,20 +78,20 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dru1dd.nouri.watchkitapp
 
-  NouriWidgets:
+  NerpaWidgets:
     type: app-extension
     platform: iOS
-    sources: [NouriWidgets, Widgets, Localization]
+    sources: [NerpaWidgets, Widgets, Localization]
     dependencies:
-      - package: NouriKit
+      - package: NerpaKit
     entitlements:
-      path: NouriWidgets/NouriWidgets.entitlements
+      path: NerpaWidgets/NerpaWidgets.entitlements
       properties:
         com.apple.security.application-groups: [group.com.dru1dd.nouri]
     info:
-      path: NouriWidgets/Info.plist
+      path: NerpaWidgets/Info.plist
       properties:
-        CFBundleDisplayName: "Nouri: Water Tracker"
+        CFBundleDisplayName: "Nerpa"
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         NSExtension:
@@ -100,20 +100,20 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dru1dd.nouri.widgets
 
-  NouriWatchWidgets:
+  NerpaWatchWidgets:
     type: app-extension
     platform: watchOS
-    sources: [NouriWatchWidgets, Widgets, Localization]
+    sources: [NerpaWatchWidgets, Widgets, Localization]
     dependencies:
-      - package: NouriKit
+      - package: NerpaKit
     entitlements:
-      path: NouriWatchWidgets/NouriWatchWidgets.entitlements
+      path: NerpaWatchWidgets/NerpaWatchWidgets.entitlements
       properties:
         com.apple.security.application-groups: [group.com.dru1dd.nouri]
     info:
-      path: NouriWatchWidgets/Info.plist
+      path: NerpaWatchWidgets/Info.plist
       properties:
-        CFBundleDisplayName: "Nouri: Water Tracker"
+        CFBundleDisplayName: "Nerpa"
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         NSExtension:
@@ -122,28 +122,28 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dru1dd.nouri.watchkitapp.widgets
 
-  NouriUITests:
+  NerpaUITests:
     type: bundle.ui-testing
     platform: iOS
-    sources: [NouriUITests]
+    sources: [NerpaUITests]
     dependencies:
-      - target: Nouri
+      - target: Nerpa
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dru1dd.nouri.uitests
         GENERATE_INFOPLIST_FILE: YES
-        TEST_TARGET_NAME: Nouri
+        TEST_TARGET_NAME: Nerpa
 
 schemes:
-  Nouri:
+  Nerpa:
     build:
       targets:
-        Nouri: all
+        Nerpa: all
     test:
       targets:
-        - NouriUITests
-        - package: NouriKit/NouriKitTests
-  NouriWatch:
+        - NerpaUITests
+        - package: NerpaKit/NerpaKitTests
+  NerpaWatch:
     build:
       targets:
-        NouriWatch: all
+        NerpaWatch: all

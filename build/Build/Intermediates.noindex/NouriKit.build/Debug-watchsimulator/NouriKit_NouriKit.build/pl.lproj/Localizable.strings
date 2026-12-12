@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%lld percent</key>
+	<string>%lld%%</string>
+	<key>+100 ml</key>
+	<string>+100 ml</string>
+	<key>+250 ml</key>
+	<string>+250 ml</string>
+	<key>+500 ml</key>
+	<string>+500 ml</string>
+	<key>A quick sip keeps you on track.</key>
+	<string>Mały łyk pomoże utrzymać cel.</string>
+	<key>Add Water</key>
+	<string>Dodaj wodę</string>
+	<key>Amount (ml)</key>
+	<string>Ilość (ml)</string>
+	<key>Beer</key>
+	<string>Piwo</string>
+	<key>Coffee</key>
+	<string>Kawa</string>
+	<key>Default</key>
+	<string>Domyślna</string>
+	<key>Due now</key>
+	<string>Pora przyjąć</string>
+	<key>Energy drink</key>
+	<string>Napój energetyczny</string>
+	<key>High Contrast</key>
+	<string>Wysoki kontrast</string>
+	<key>Juice</key>
+	<string>Sok</string>
+	<key>Log a glass of water in Nouri.</key>
+	<string>Zapisz szklankę wody w Nouri.</string>
+	<key>Midnight</key>
+	<string>Północ</string>
+	<key>Milk</key>
+	<string>Mleko</string>
+	<key>Missed</key>
+	<string>Nieprzyjęte</string>
+	<key>Ocean</key>
+	<string>Ocean</string>
+	<key>Other</key>
+	<string>Inne</string>
+	<key>Skip</key>
+	<string>Pomiń</string>
+	<key>Skipped</key>
+	<string>Pominięto</string>
+	<key>Snooze 10 min</key>
+	<string>Odłóż o 10 min</string>
+	<key>Soft drink</key>
+	<string>Napój gazowany</string>
+	<key>Spirits</key>
+	<string>Mocny alkohol</string>
+	<key>Taken</key>
+	<string>Przyjęto</string>
+	<key>Tea</key>
+	<string>Herbata</string>
+	<key>Today</key>
+	<string>Dziś</string>
+	<key>Upcoming</key>
+	<string>Nadchodzi</string>
+	<key>Water</key>
+	<string>Woda</string>
+	<key>Water %lld percent</key>
+	<string>Woda: %lld%%</string>
+	<key>Water %lld percent, medications %lld percent</key>
+	<string>Woda: %lld%%, leki: %lld%%</string>
+	<key>Wine</key>
+	<string>Wino</string>
+	<key>medication</key>
+	<string>lek</string>
+	<key>💊 Time to take %@</key>
+	<string>💊 Pora przyjąć: %@</string>
+	<key>💧 Time for a drink</key>
+	<string>💧 Czas na łyk wody</string>
+</dict>
+</plist>

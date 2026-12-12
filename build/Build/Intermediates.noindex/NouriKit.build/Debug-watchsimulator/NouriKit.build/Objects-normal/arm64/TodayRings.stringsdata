@@ -1,0 +1,40 @@
+{
+  "source": "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/NouriKit/Sources/NouriKit/UI/TodayRings.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Today",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "Water %lld percent, medications %lld percent",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Water %lld percent",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld percent",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 91
+        }
+      }
+    ]
+  },
+  "version": 1
+}
