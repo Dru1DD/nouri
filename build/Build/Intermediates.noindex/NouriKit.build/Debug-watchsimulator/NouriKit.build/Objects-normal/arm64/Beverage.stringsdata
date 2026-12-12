@@ -1,0 +1,96 @@
+{
+  "source": "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/NouriKit/Sources/NouriKit/Domain/Beverage.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Water",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 10
+        }
+      },
+      {
+        "comment": "",
+        "key": "Coffee",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 11
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tea",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 12
+        }
+      },
+      {
+        "comment": "",
+        "key": "Milk",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 13
+        }
+      },
+      {
+        "comment": "",
+        "key": "Juice",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 14
+        }
+      },
+      {
+        "comment": "",
+        "key": "Soft drink",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 15
+        }
+      },
+      {
+        "comment": "",
+        "key": "Energy drink",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beer",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wine",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "Spirits",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "Other",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 20
+        }
+      }
+    ]
+  },
+  "version": 1
+}

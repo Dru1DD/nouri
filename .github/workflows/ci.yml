@@ -14,6 +14,6 @@ jobs:
     runs-on: macos-26
     steps:
       - uses: actions/checkout@v4
-      - name: NouriKit tests
-        working-directory: NouriKit
+      - name: NerpaKit tests
+        working-directory: NerpaKit
         run: swift test

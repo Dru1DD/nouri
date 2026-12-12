@@ -1,0 +1,40 @@
+{
+  "source": "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/NouriKit/Sources/NouriKit/Domain/Appearance.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Default",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ocean",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "Midnight",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "High Contrast",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 19
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,11 +1,11 @@
-# Nuori — Task 3: Customer Pain & Willingness to Pay
+# Nerpa — Task 3: Customer Pain & Willingness to Pay
 
 Дата сбора и доступа ко всем источникам: **2026-10-10**, если не указано иное.
-Автор: desk research (Claude) по брифу NUORI Shared Research Brief.
+Автор: desk research (Claude) по брифу NERPA Shared Research Brief.
 Связанные документы: Task 1 — `../research_old/task1-competitive-intelligence.md` (market map, цены, App ID); Task 2 — `../research_old/02-marketing-growth-intelligence.md` (каналы).
 Полная закодированная выборка: [`03-evidence.csv`](03-evidence.csv) (238 строк, ID `E001`–`E238`).
 
-> Это не доказательство спроса на Nuori. Публичные отзывы и обсуждения показывают, **что люди говорят о существующих решениях**. Готовность платить за Nuori нужно проверять отдельно (разделы 7–8).
+> Это не доказательство спроса на Nerpa. Публичные отзывы и обсуждения показывают, **что люди говорят о существующих решениях**. Готовность платить за Nerpa нужно проверять отдельно (разделы 7–8).
 
 **Легенда:** [FACT] — первичный источник (отзыв, пост, документация); [ESTIMATE] — оценка стороннего сервиса; [INFERENCE] — вывод из нескольких источников; [UNKNOWN] — данных нет; [HYPOTHESIS] — требует проверки.
 
@@ -98,7 +98,7 @@
 | Reddit API Arctic Shift после ~15 запросов стал возвращать timeout | Поиск по r/ADHD, r/POTS, r/KidneyStones, r/ChronicIllness, r/caregivers **не выполнен** — [UNKNOWN]. Сегменты E5 и ADHD опираются в основном на App Store и r/AppleWatch |
 | Комментарии одной ветки не независимы | Распределение: 10 единиц из ветки 16stg01, по 6 — из 1wz3edq и 1vaykj7. В таблицах указано число веток и приложений |
 | Часть r/Ozempic комментариев о MeAgain (2025-08-08) похожа на скрытую рекламу; в r/Zepbound есть комментарии разработчиков Frontload и (вероятно) Kairo | MeAgain-комментарии не закодированы; Frontload и Kairo помечены в CSV как promotional и используются только как сигнал конкуренции |
-| Нет интервью, нет данных Nuori TestFlight | Все выводы о Nuori — [HYPOTHESIS] |
+| Нет интервью, нет данных Nerpa TestFlight | Все выводы о Nerpa — [HYPOTHESIS] |
 | Европа: PL — 7 единиц, DE — 17; FR/NL не собирались | Выводы по странам ЕС — низкая уверенность |
 
 ---
@@ -238,7 +238,7 @@
 - **Что не работает:** Apple — один повтор через 30 минут; по словам комментатора r/AppleWatch, сторонние приложения не могут постоянно вибрировать на Watch (не проверено по документации Apple).
 - **За:** 20 единиц, 10 источников; Pill Buddy хвалят именно за «HARASS».
 - **Против:** обратная боль — «every app… wants to constantly be on your notification screen»; часть людей хочет **меньше** уведомлений.
-- **Следствие для Nuori:** [HYPOTHESIS] настраиваемая эскалация «до отметки на часах» — более конкретное преимущество над Apple, чем «есть Watch».
+- **Следствие для Nerpa:** [HYPOTHESIS] настраиваемая эскалация «до отметки на часах» — более конкретное преимущество над Apple, чем «есть Watch».
 
 ### JTBD-4. «Когда руки или телефон заняты, я хочу отметить действие одним касанием на запястье и не открывать приложение»
 - **Сейчас используют:** complications WaterMinder и Waterllama, кнопку в Watch Control Center, Shortcuts, действия из уведомления.
@@ -324,7 +324,7 @@
 **Ранжирование для проверки** (не выбор ICP):
 1. **B + C как один «medication adherence on the wrist» сегмент.** Острая боль, конкретные пробелы Apple (эскалация, complication-чеклист, Shortcuts), WTP в форме разовой покупки.
 2. **D — «вода как часть терапии».** Единственная естественная связка вода + лекарства; проверить в интервью, есть ли у них лекарственный компонент.
-3. **A** — только если Nuori сможет доказать надёжность complications, а не наличие Watch.
+3. **A** — только если Nerpa сможет доказать надёжность complications, а не наличие Watch.
 4. **E** — снизить приоритет относительно Task 1 для Watch-first.
 
 **Вывод по ICP**
@@ -341,7 +341,7 @@
 
 | Сегмент / Job | Наблюдаемый сигнал | Что он подтверждает | Чего не подтверждает | Источник |
 |---|---|---|---|---|
-| B / JTBD-2 | «I'd have paid a more reasonable subscription of £10 a year but £40 just not in my budget» | Ценовой потолок для простого reminder у бывшего пользователя ~£10/год | Что этот человек заплатит Nuori; что £10 — массовый уровень | Medisafe GB, 2026-01-21 |
+| B / JTBD-2 | «I'd have paid a more reasonable subscription of £10 a year but £40 just not in my budget» | Ценовой потолок для простого reminder у бывшего пользователя ~£10/год | Что этот человек заплатит Nerpa; что £10 — массовый уровень | Medisafe GB, 2026-01-21 |
 | B / JTBD-2 | «there's no chance I'll be paying £5 a month for a daily reminder» + 79 похожих | Подписка $3–5/мес на reminder ведёт к churn | Что все ушедшие не заплатили бы меньше | Medisafe GB, 2026-05-26; корпус |
 | B / JTBD-2 | Pill Reminder: «Spend the purchase price of $2.99… well worth it» | Разовая покупка ~$3 принимается | Объём продаж; конверсию free→paid | Pill Reminder US, 2026-09-29 |
 | B / приватность | Ушёл из Apple Health в Pill Reminder: «no data is shared… great lifetime price» | Есть люди, которые платят за отдельное приложение **сверх** Apple | Что это больше единиц на тысячу | Pill Reminder GB, 2026-04-21 |
@@ -352,14 +352,14 @@
 | A | «It's convenient for my apple watch but the subscription to add coffee just turns me away» | Watch не перевешивает неприятие подписки | — | WaterMinder US (дата фида ненадёжна) |
 | A | «Warum soll ich monatlich für ein Trink Tagebuch bezahlen?… sollte… out-of-the box mit der Apple Watch geshipped werden» | DE: подписка на дневник воды воспринимается как несправедливая | Что DE не платит разово | WaterMinder DE (дата фида ненадёжна) |
 | A | «I miss the days of one off purchases» / «subscription model apps… for such a simple function» | Неприятие подписки на локальное простое приложение | — | r/AppleWatch 2023, 2025 |
-| C | Due (one-time) рекомендуют как «annoying» reminder | Разовая покупка за настойчивость | WTP за Nuori | r/AppleWatch, 2025-02-11 |
+| C | Due (one-time) рекомендуют как «annoying» reminder | Разовая покупка за настойчивость | WTP за Nerpa | r/AppleWatch, 2025-02-11 |
 | D / JTBD-5 | «Best return on investment I've ever made on an app» (медицинская причина) | Высокая субъективная ценность у D | Цену; масштаб D | WaterMinder US (дата фида ненадёжна) |
 | E | «Worth the price» (2 года), free→paid «Game changer» | GLP-1 платят за аналитику дозы | Что платят за Watch | Shotsy US, 2026 |
 | E | «$15/month?! That's how much Netflix is», «$20 → $40 a year… greed» | Резкий отказ при росте цены | — | Shotsy US, 2026-09/10 |
 | E | 5+ бесплатных альтернатив названы в одной ветке | Ценовое давление в GLP-1 | — | r/Zepbound, 2026-08-29 |
 | E | Подруга купила платное и «was sorry… metrics not worth her time and effort in entering» | Платный функционал, требующий ввода, разочаровывает | — | r/Zepbound, 2026-08-09 |
 | Общий | «If you value something you should pay for it» / «I wanted to support her so I got the paid version» | Мотив «поддержать автора» реален (founder story) | Масштаб | r/Zepbound 2026; Waterful PL |
-| Категория (вторично) | RevenueCat 2026: hard paywall — 10,7% trial→paid к D35 против 2,1% у freemium; ~72% годовых подписчиков отменяют в первый год; trials 17–32 дня конвертируют 42,5% против 25,5% у <4 дней | Общая механика подписок | **Health & Fitness отдельно не раскрыт**; к Nuori не переносится напрямую | [RevenueCat, 2026-03-19](https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026.md) [ESTIMATE — данные клиентов RevenueCat] |
+| Категория (вторично) | RevenueCat 2026: hard paywall — 10,7% trial→paid к D35 против 2,1% у freemium; ~72% годовых подписчиков отменяют в первый год; trials 17–32 дня конвертируют 42,5% против 25,5% у <4 дней | Общая механика подписок | **Health & Fitness отдельно не раскрыт**; к Nerpa не переносится напрямую | [RevenueCat, 2026-03-19](https://www.revenuecat.com/blog/growth/subscription-app-trends-benchmarks-2026.md) [ESTIMATE — данные клиентов RevenueCat] |
 
 **Баланс в выборке:** WTP+ 24, WTP− 24, free-enough 3. Почти все WTP+ — **разовые или lifetime-покупки либо GLP-1**. Почти все WTP− — **подписки на простое действие**.
 
@@ -375,7 +375,7 @@
 
 **Вывод по WTP**
 - Подтверждено: для простых reminder-утилит **разовая цена принимается, подписка — нет**; рост цены в GLP-1 вызывает немедленный churn.
-- Неизвестно: конверсии; доля платящих; WTP именно за Nuori.
+- Неизвестно: конверсии; доля платящих; WTP именно за Nerpa.
 - Уверенность: **средняя** в форме оплаты, **низкая** в уровне цены.
 - Что делать: не строить подписочный paywall. Первым тестом цены сделать one-time vs annual на landing (раздел 8).
 
@@ -394,7 +394,7 @@
 
 Вознаграждение: благодарность или lifetime-доступ, **без обещаний будущих функций**.
 
-### 7.2 Скрипт (Mom Test; без питчинга Nuori до конца)
+### 7.2 Скрипт (Mom Test; без питчинга Nerpa до конца)
 
 **Открытие (1 мин).** «Я изучаю, как люди справляются с ежедневными health-делами. Тут нет правильных ответов, я ничего не продаю».
 
@@ -431,7 +431,7 @@
 **Запрещено:**
 - «Понравилось бы вам приложение, которое объединяет воду и лекарства?»;
 - «Заплатили бы вы $X?»;
-- рассказ о Nuori до блока 5.
+- рассказ о Nerpa до блока 5.
 
 ### 7.3 Короткий опрос (для тестировщиков и landing; 8 вопросов, 2 минуты)
 
@@ -464,10 +464,10 @@
 
 | # | Эксперимент | Что делаем | Бюджет | Метрика / порог |
 |---|---|---|---|---|
-| X1 | **Тест позиционирования** | Одна страница, 3 заголовка по очереди (по ~1 неделе или split): (a) «Never wonder "did I take it?" — check off meds on your wrist» (b) «Water and meds, one glance at your watch» (c) «Medication reminders on your wrist — private, no account». Подзаголовок: «Free TestFlight beta. Paid version not available yet.» Формулировку «won't let you forget» использовать только после появления эскалации повторных напоминаний: сейчас в Nuori только Taken / Snooze 10 min / Skip (README), и такой заголовок обещал бы несуществующую функцию | $0 (органика) / $100 (Reddit ads на r/AppleWatch, r/shortcuts) | CTR на «Join beta» ≥ 8% от уникальных визитов; лидер выигрывает с отрывом ≥30% |
+| X1 | **Тест позиционирования** | Одна страница, 3 заголовка по очереди (по ~1 неделе или split): (a) «Never wonder "did I take it?" — check off meds on your wrist» (b) «Water and meds, one glance at your watch» (c) «Medication reminders on your wrist — private, no account». Подзаголовок: «Free TestFlight beta. Paid version not available yet.» Формулировку «won't let you forget» использовать только после появления эскалации повторных напоминаний: сейчас в Nerpa только Taken / Snooze 10 min / Skip (README), и такой заголовок обещал бы несуществующую функцию | $0 (органика) / $100 (Reddit ads на r/AppleWatch, r/shortcuts) | CTR на «Join beta» ≥ 8% от уникальных визитов; лидер выигрывает с отрывом ≥30% |
 | X2 | **Hydration-first vs medication-first** | Две TestFlight-сборки или два onboarding-пути (первый экран — вода или лекарства); случайное распределение новых тестировщиков | $0 | D7: доля, сделавших ≥1 действие на 5 из 7 дней; сравнить ветки |
 | X3 | **Apple Watch-first messaging** | В X1 добавить вариант без упоминания Watch («on your phone and wrist» vs «built for Apple Watch»); в анкете при входе — «носите ли Watch ежедневно» | $0–100 | Если Watch-вариант не выигрывает ≥30% — Watch не причина выбора, а удержание |
-| X4 | **Прозрачный тест цены** | Кнопка «Get Nuori Pro» → экран «Pro isn't available yet. Which would you prefer? ◯ $6.99 once ◯ $9.99/year ◯ Free with tip jar ◯ I wouldn't pay» → email | $0 | ≥10% кликнувших оставляют email; распределение ответов; **не** считать клики покупками |
+| X4 | **Прозрачный тест цены** | Кнопка «Get Nerpa Pro» → экран «Pro isn't available yet. Which would you prefer? ◯ $6.99 once ◯ $9.99/year ◯ Free with tip jar ◯ I wouldn't pay» → email | $0 | ≥10% кликнувших оставляют email; распределение ответов; **не** считать клики покупками |
 | X5 | **Наблюдение за повторным использованием** | 14 дней, 12 тестировщиков + новые из X1. Локально (без аналитики, приватность): экран «Export my week» → тестировщик присылает скрин по просьбе; или дневник «отметьте, что сделали на часах». Плюс одно интервью на 14-й день | $0 | ≥50% тестировщиков используют ≥4 из 7 дней на 2-й неделе; ≥30% действий — с Watch или complication |
 
 Бюджетные сценарии:
@@ -483,10 +483,10 @@
 |---|---|---|---|---|
 | 1 | Людям нужна **связка** вода + лекарства | Это ядро позиционирования | 0,3% кросс-упоминаний; 1 явный запрос | Интервью: всплывает ли спонтанно? X2 |
 | 2 | Apple Watch — **причина выбора** | Watch-first определяет roadmap | 0 завершённых переходов ради Watch (4 старые покупки «ради Watch»); Watch — 2–8% обсуждений | X3; 14-дневное наблюдение |
-| 3 | Пользователи знают Apple Medications и недовольны | Если не знают, Nuori конкурирует с незнанием, а не с продуктом | Многие **не знали** и были довольны после подсказки | Вопрос 11 скрипта |
-| 4 | Nuori может интегрироваться с Apple Medications | Пользователи просят синк, а не второй список | HealthKit Medications API **read-only** (iOS 26; iOS 27 — [UNKNOWN]) | Прототип: чтение расписания Apple → эскалация в Nuori; проверить UX двойной отметки |
+| 3 | Пользователи знают Apple Medications и недовольны | Если не знают, Nerpa конкурирует с незнанием, а не с продуктом | Многие **не знали** и были довольны после подсказки | Вопрос 11 скрипта |
+| 4 | Nerpa может интегрироваться с Apple Medications | Пользователи просят синк, а не второй список | HealthKit Medications API **read-only** (iOS 26; iOS 27 — [UNKNOWN]) | Прототип: чтение расписания Apple → эскалация в Nerpa; проверить UX двойной отметки |
 | 5 | Пользователи заплатят подпиской | Определяет бизнес-модель | Подписка на reminder = главная причина churn | X4 |
-| 6 | Платформа позволяет «настойчивую» эскалацию на Watch | JTBD-3 — самое сильное отличие | По словам комментатора r/AppleWatch, приложения не могут постоянно вибрировать без foreground (не проверено по документации); Critical Alerts требуют entitlement от Apple ([UNKNOWN] для Nuori) | Проверить entitlement и time-sensitive notifications на устройстве |
+| 6 | Платформа позволяет «настойчивую» эскалацию на Watch | JTBD-3 — самое сильное отличие | По словам комментатора r/AppleWatch, приложения не могут постоянно вибрировать без foreground (не проверено по документации); Critical Alerts требуют entitlement от Apple ([UNKNOWN] для Nerpa) | Проверить entitlement и time-sensitive notifications на устройстве |
 | 7 | GLP-1 — главный сегмент (Task 1) | Можно уйти в переполненный рынок | Watch-запросов 3 из 1 651; укол раз в неделю | 2–3 интервью с GLP-1 пользователями Watch |
 | 8 | Калории можно просто убрать | Калории и белок — ежедневная частота в GLP-1 и MFP | [INFERENCE] калории ≠ основа Watch-first, но могут быть якорем частоты | Посмотреть в X5, какие действия тестировщики делают чаще |
 
@@ -524,7 +524,7 @@
 - **Неизвестно:**
   - нужна ли связка вода + лекарства хоть одному сегменту, кроме D;
   - Watch — фактор выбора или только удержания;
-  - реальная WTP за Nuori;
+  - реальная WTP за Nerpa;
   - сегменты ADHD, POTS и почки на Reddit (сбор не удался).
 - **Уверенность:** **средняя** в описании болей и формы WTP; **низкая** в выборе ICP и в ценности связки.
 - **Действие:**
@@ -575,4 +575,4 @@
 | Комментарии Product Hunt | Открыть страницы FamilyMeds, GoodPill и аналогов вручную |
 | FR / NL отзывы | Перезапустить RSS для `fr`, `nl` по приложениям из Task 1 |
 | Даты отзывов WaterMinder в RSS | Сверить даты на странице App Store для цитируемых отзывов |
-| Critical Alerts entitlement для Nuori | Запрос в Apple Developer (форма entitlement) |
+| Critical Alerts entitlement для Nerpa | Запрос в Apple Developer (форма entitlement) |

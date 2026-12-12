@@ -1,0 +1,961 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1BEE4E463A9D477E0E049ED9 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6F12C1F9EF5B1A796A2758D2 /* Localizable.xcstrings */; };
+		3654AEC5C9EF368FE92ED62B /* NerpaWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 458A0FD4F568DD425F6E5C96 /* NerpaWidgets.swift */; };
+		3EFC208AAF97FE8EE9EA11C1 /* NerpaWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 458A0FD4F568DD425F6E5C96 /* NerpaWidgets.swift */; };
+		46ABB96FD3625B4E4A5E8EC5 /* MedicationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8752B4CC6E8E94C18E3329C8 /* MedicationsView.swift */; };
+		4B5034203D4B81B3247F4AA1 /* WatchViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D895B28BCD339BD4020DC28E /* WatchViews.swift */; };
+		510C327A30DC292924915817 /* NerpaKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9E5C55CCA375CC942C828CD3 /* NerpaKit */; };
+		594238CE7E861AB9A9375EC8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0E00BA300FFEAD2763428689 /* Assets.xcassets */; };
+		5B92CEB242D6344E6D41CF42 /* NerpaWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1449BDC90B36FFAB57A7E19 /* NerpaWatchApp.swift */; };
+		5B9FC2A0967D419CEAAA4924 /* NerpaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68FCE2E164AA3ED032D8B724 /* NerpaUITests.swift */; };
+		640AF796A4E227C90CFB6B4F /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C7FB6E5C135F8619D9F867CF /* InfoPlist.xcstrings */; };
+		7009E9D94BD5B708B0C75AB0 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CFCD58D62EBD0EC834277C30 /* PrivacyInfo.xcprivacy */; };
+		701CB8FB333CE692BC1AEB00 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A986283A5CDBA4D67B112F8A /* Theme.swift */; };
+		7190D5424208C53D9DA269A0 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6F12C1F9EF5B1A796A2758D2 /* Localizable.xcstrings */; };
+		7A09DE85B1A497F8997C4796 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7827C81D34EC87D6290359C0 /* PrivacyInfo.xcprivacy */; };
+		7D60AF2BB72449C35830A1E9 /* NerpaKit in Frameworks */ = {isa = PBXBuildFile; productRef = 037BB9D3864CB7DECD880CD4 /* NerpaKit */; };
+		8712B41A2B0FD3C5C201AC8B /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6F12C1F9EF5B1A796A2758D2 /* Localizable.xcstrings */; };
+		8A60BD28B38D66AD89A02692 /* ActivityDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B677064530872563C881E19 /* ActivityDashboardView.swift */; };
+		9837DC6C674111956CF6E4B1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 101C2A2C2D5B5FBEDDEF2892 /* Assets.xcassets */; };
+		9AE1AEC7A84D55FED63145E9 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6F12C1F9EF5B1A796A2758D2 /* Localizable.xcstrings */; };
+		A2329A84FD8B5D524C892B9D /* NerpaWatchWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FCA2504A68CA54B4BE12789F /* NerpaWatchWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B114911CCDA6AACC76A4CD9A /* NerpaKit in Frameworks */ = {isa = PBXBuildFile; productRef = B34D37E9389EB8F9579FF68B /* NerpaKit */; };
+		B29C319EDBBDB45F59AF82A4 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0B1A315CE79FB29F09AD7DD /* OnboardingView.swift */; };
+		B6A2F622BC66F159264148FC /* HistoryAndSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2E92AD18A9EBE05BB73BA6 /* HistoryAndSettings.swift */; };
+		B6EF4CA1BE439EE0ECE96B30 /* NerpaKit in Frameworks */ = {isa = PBXBuildFile; productRef = B1FC94D0B3540811931CD586 /* NerpaKit */; };
+		D38CA775504D393EB3158C3C /* NerpaWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 49EF4A3810FAD463186C3C66 /* NerpaWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D672F60F69203A0BC92FA4A4 /* EntryForms.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F9B8EB6C1CC524FDE61291F /* EntryForms.swift */; };
+		DFFD37756CDAA6876D9C9217 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E26C03E16E1174D3E9D5E610 /* DashboardView.swift */; };
+		E6A22D56E2883D0BE9FBD464 /* NerpaWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 78FA3B12B7C53B38BD1D0CC5 /* NerpaWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F8412C261E5A7BA639048073 /* NerpaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 391DB294009D0A5FB0C0FCF3 /* NerpaApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4C066E00DE52595492C4E19D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 231362C384FFAEEB0B8FDCFE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3C7B0FA0C99B7BA8F6B82F67;
+			remoteInfo = NerpaWidgets;
+		};
+		89579DCEFFD0F3B76E23BE7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 231362C384FFAEEB0B8FDCFE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 409693AE3B2CC25333339909;
+			remoteInfo = Nerpa;
+		};
+		C204D2A2B763AA045D96FC13 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 231362C384FFAEEB0B8FDCFE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA9762BD51A06C35650196E1;
+			remoteInfo = NerpaWatch;
+		};
+		D26557CDC19880746BAE78B5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 231362C384FFAEEB0B8FDCFE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F118F76572A532DB392D3E36;
+			remoteInfo = NerpaWatchWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		5E51EC63E84FE07B2F387CF1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A2329A84FD8B5D524C892B9D /* NerpaWatchWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CE6D490186171B8DB284329 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				E6A22D56E2883D0BE9FBD464 /* NerpaWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBEF8FC04E4D8438C6A1412E /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D38CA775504D393EB3158C3C /* NerpaWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01AC15E132D24E15D47A2145 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0A2E92AD18A9EBE05BB73BA6 /* HistoryAndSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryAndSettings.swift; sourceTree = "<group>"; };
+		0E00BA300FFEAD2763428689 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		101C2A2C2D5B5FBEDDEF2892 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1671E86F8A37C12659E630A4 /* Nerpa.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Nerpa.entitlements; sourceTree = "<group>"; };
+		391DB294009D0A5FB0C0FCF3 /* NerpaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NerpaApp.swift; sourceTree = "<group>"; };
+		43C20501083444829BF8D9EF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		458A0FD4F568DD425F6E5C96 /* NerpaWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NerpaWidgets.swift; sourceTree = "<group>"; };
+		49EF4A3810FAD463186C3C66 /* NerpaWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = NerpaWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		68FCE2E164AA3ED032D8B724 /* NerpaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NerpaUITests.swift; sourceTree = "<group>"; };
+		6B677064530872563C881E19 /* ActivityDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityDashboardView.swift; sourceTree = "<group>"; };
+		6F12C1F9EF5B1A796A2758D2 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		6F9B8EB6C1CC524FDE61291F /* EntryForms.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryForms.swift; sourceTree = "<group>"; };
+		7827C81D34EC87D6290359C0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		78FA3B12B7C53B38BD1D0CC5 /* NerpaWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NerpaWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8682B09C09A4247D96CEF62E /* NerpaUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NerpaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8752B4CC6E8E94C18E3329C8 /* MedicationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicationsView.swift; sourceTree = "<group>"; };
+		A23F8D2A45B8AC960B525AE9 /* NerpaKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = NerpaKit; path = NerpaKit; sourceTree = SOURCE_ROOT; };
+		A986283A5CDBA4D67B112F8A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		AC3EB7881220F43321FB33AB /* NerpaWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NerpaWidgets.entitlements; sourceTree = "<group>"; };
+		BD8EF354B8B1F5BC25BF883C /* NerpaWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NerpaWatch.entitlements; sourceTree = "<group>"; };
+		BF02C681D36C0067666054B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C0B1A315CE79FB29F09AD7DD /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		C1449BDC90B36FFAB57A7E19 /* NerpaWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NerpaWatchApp.swift; sourceTree = "<group>"; };
+		C7FB6E5C135F8619D9F867CF /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		CFCD58D62EBD0EC834277C30 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D895B28BCD339BD4020DC28E /* WatchViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchViews.swift; sourceTree = "<group>"; };
+		E26C03E16E1174D3E9D5E610 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		E32397BB1C793335539EAE77 /* Nerpa.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Nerpa.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E48B0651AC54E6B4CF4B6F40 /* NerpaWatchWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NerpaWatchWidgets.entitlements; sourceTree = "<group>"; };
+		EF968A8463FBCA425382985B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FCA2504A68CA54B4BE12789F /* NerpaWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NerpaWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1E7FE488DB9D72E6F625E297 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B114911CCDA6AACC76A4CD9A /* NerpaKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		47477A1898CCDA2FF3DFE3E5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6EF4CA1BE439EE0ECE96B30 /* NerpaKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF79FDC1934A317A8E015420 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D60AF2BB72449C35830A1E9 /* NerpaKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B15DA5BB9E19BC8B7ECC53FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				510C327A30DC292924915817 /* NerpaKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0DF229781B354C9BAD1DA27F /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				6F12C1F9EF5B1A796A2758D2 /* Localizable.xcstrings */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		447DFE1398E5778CF9A07AEF /* NerpaWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				01AC15E132D24E15D47A2145 /* Info.plist */,
+				AC3EB7881220F43321FB33AB /* NerpaWidgets.entitlements */,
+			);
+			path = NerpaWidgets;
+			sourceTree = "<group>";
+		};
+		4F633CDC1E2821EE944A478E /* NerpaWatch */ = {
+			isa = PBXGroup;
+			children = (
+				101C2A2C2D5B5FBEDDEF2892 /* Assets.xcassets */,
+				BF02C681D36C0067666054B4 /* Info.plist */,
+				BD8EF354B8B1F5BC25BF883C /* NerpaWatch.entitlements */,
+				C1449BDC90B36FFAB57A7E19 /* NerpaWatchApp.swift */,
+				7827C81D34EC87D6290359C0 /* PrivacyInfo.xcprivacy */,
+				D895B28BCD339BD4020DC28E /* WatchViews.swift */,
+			);
+			path = NerpaWatch;
+			sourceTree = "<group>";
+		};
+		535DBED90745E692E6862F57 /* Nerpa */ = {
+			isa = PBXGroup;
+			children = (
+				0E00BA300FFEAD2763428689 /* Assets.xcassets */,
+				43C20501083444829BF8D9EF /* Info.plist */,
+				C7FB6E5C135F8619D9F867CF /* InfoPlist.xcstrings */,
+				1671E86F8A37C12659E630A4 /* Nerpa.entitlements */,
+				391DB294009D0A5FB0C0FCF3 /* NerpaApp.swift */,
+				CFCD58D62EBD0EC834277C30 /* PrivacyInfo.xcprivacy */,
+				C694C1B5097D1D163508E0FA /* Views */,
+			);
+			path = Nerpa;
+			sourceTree = "<group>";
+		};
+		5E5B54EA8E048C859F60CC5B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E32397BB1C793335539EAE77 /* Nerpa.app */,
+				8682B09C09A4247D96CEF62E /* NerpaUITests.xctest */,
+				78FA3B12B7C53B38BD1D0CC5 /* NerpaWatch.app */,
+				FCA2504A68CA54B4BE12789F /* NerpaWatchWidgets.appex */,
+				49EF4A3810FAD463186C3C66 /* NerpaWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6F1C745C82CC5D8CAD95CA87 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				A23F8D2A45B8AC960B525AE9 /* NerpaKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		744E1E74F5656A5AD62C968C = {
+			isa = PBXGroup;
+			children = (
+				0DF229781B354C9BAD1DA27F /* Localization */,
+				535DBED90745E692E6862F57 /* Nerpa */,
+				B40F746408D41DDB731FB8DC /* NerpaUITests */,
+				4F633CDC1E2821EE944A478E /* NerpaWatch */,
+				DE6E4A9CDDC008496986B21C /* NerpaWatchWidgets */,
+				447DFE1398E5778CF9A07AEF /* NerpaWidgets */,
+				6F1C745C82CC5D8CAD95CA87 /* Packages */,
+				EB0C082D8B77BC9FABBF7D7F /* Widgets */,
+				5E5B54EA8E048C859F60CC5B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B40F746408D41DDB731FB8DC /* NerpaUITests */ = {
+			isa = PBXGroup;
+			children = (
+				68FCE2E164AA3ED032D8B724 /* NerpaUITests.swift */,
+			);
+			path = NerpaUITests;
+			sourceTree = "<group>";
+		};
+		C694C1B5097D1D163508E0FA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6B677064530872563C881E19 /* ActivityDashboardView.swift */,
+				E26C03E16E1174D3E9D5E610 /* DashboardView.swift */,
+				6F9B8EB6C1CC524FDE61291F /* EntryForms.swift */,
+				0A2E92AD18A9EBE05BB73BA6 /* HistoryAndSettings.swift */,
+				8752B4CC6E8E94C18E3329C8 /* MedicationsView.swift */,
+				C0B1A315CE79FB29F09AD7DD /* OnboardingView.swift */,
+				A986283A5CDBA4D67B112F8A /* Theme.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		DE6E4A9CDDC008496986B21C /* NerpaWatchWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				EF968A8463FBCA425382985B /* Info.plist */,
+				E48B0651AC54E6B4CF4B6F40 /* NerpaWatchWidgets.entitlements */,
+			);
+			path = NerpaWatchWidgets;
+			sourceTree = "<group>";
+		};
+		EB0C082D8B77BC9FABBF7D7F /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				458A0FD4F568DD425F6E5C96 /* NerpaWidgets.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3C7B0FA0C99B7BA8F6B82F67 /* NerpaWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE55C324ADB5FEF9592EA329 /* Build configuration list for PBXNativeTarget "NerpaWidgets" */;
+			buildPhases = (
+				75A1C8874B11D02E0A855A31 /* Sources */,
+				813D98EE54E5FE28765A6BC8 /* Resources */,
+				B15DA5BB9E19BC8B7ECC53FA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NerpaWidgets;
+			packageProductDependencies = (
+				9E5C55CCA375CC942C828CD3 /* NerpaKit */,
+			);
+			productName = NerpaWidgets;
+			productReference = 49EF4A3810FAD463186C3C66 /* NerpaWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		409693AE3B2CC25333339909 /* Nerpa */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17C51DE2EFBA233D66AB76E4 /* Build configuration list for PBXNativeTarget "Nerpa" */;
+			buildPhases = (
+				25146D0DA44192F3246B3AA2 /* Sources */,
+				7D5873823544382C7E505BDD /* Resources */,
+				1E7FE488DB9D72E6F625E297 /* Frameworks */,
+				BBEF8FC04E4D8438C6A1412E /* Embed Foundation Extensions */,
+				7CE6D490186171B8DB284329 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A711DED6538F4828D2ABA1E9 /* PBXTargetDependency */,
+				C3D7C65F6154997BCEB448D2 /* PBXTargetDependency */,
+			);
+			name = Nerpa;
+			packageProductDependencies = (
+				B34D37E9389EB8F9579FF68B /* NerpaKit */,
+			);
+			productName = Nerpa;
+			productReference = E32397BB1C793335539EAE77 /* Nerpa.app */;
+			productType = "com.apple.product-type.application";
+		};
+		557392B5C51D579B9255CD45 /* NerpaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17BB6803D3F8F235C95D36D4 /* Build configuration list for PBXNativeTarget "NerpaUITests" */;
+			buildPhases = (
+				990D60E177DAD4B1B483BC3C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AB678F482216778771CFC753 /* PBXTargetDependency */,
+			);
+			name = NerpaUITests;
+			packageProductDependencies = (
+			);
+			productName = NerpaUITests;
+			productReference = 8682B09C09A4247D96CEF62E /* NerpaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		AA9762BD51A06C35650196E1 /* NerpaWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BB04C537922143DEE9CF87B /* Build configuration list for PBXNativeTarget "NerpaWatch" */;
+			buildPhases = (
+				66DE18F43D0B884398444A39 /* Sources */,
+				04F01245B3FEEBDECA401B36 /* Resources */,
+				47477A1898CCDA2FF3DFE3E5 /* Frameworks */,
+				5E51EC63E84FE07B2F387CF1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4A7F9B2E1ED10E2B476952BE /* PBXTargetDependency */,
+			);
+			name = NerpaWatch;
+			packageProductDependencies = (
+				B1FC94D0B3540811931CD586 /* NerpaKit */,
+			);
+			productName = NerpaWatch;
+			productReference = 78FA3B12B7C53B38BD1D0CC5 /* NerpaWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F118F76572A532DB392D3E36 /* NerpaWatchWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24DB56260BBB9398326FE6A1 /* Build configuration list for PBXNativeTarget "NerpaWatchWidgets" */;
+			buildPhases = (
+				84E461EA32450394CCD8CB3D /* Sources */,
+				3B01DD3ABCBD52CBC6819BCF /* Resources */,
+				AF79FDC1934A317A8E015420 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NerpaWatchWidgets;
+			packageProductDependencies = (
+				037BB9D3864CB7DECD880CD4 /* NerpaKit */,
+			);
+			productName = NerpaWatchWidgets;
+			productReference = FCA2504A68CA54B4BE12789F /* NerpaWatchWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		231362C384FFAEEB0B8FDCFE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3C7B0FA0C99B7BA8F6B82F67 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					409693AE3B2CC25333339909 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					557392B5C51D579B9255CD45 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = 409693AE3B2CC25333339909;
+					};
+					AA9762BD51A06C35650196E1 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					F118F76572A532DB392D3E36 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A88A4792D9B43D99A78780A2 /* Build configuration list for PBXProject "Nerpa" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				pl,
+				ru,
+				uk,
+			);
+			mainGroup = 744E1E74F5656A5AD62C968C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C9AD74534D0FEF9149D0978F /* XCLocalSwiftPackageReference "NerpaKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5E5B54EA8E048C859F60CC5B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				409693AE3B2CC25333339909 /* Nerpa */,
+				AA9762BD51A06C35650196E1 /* NerpaWatch */,
+				3C7B0FA0C99B7BA8F6B82F67 /* NerpaWidgets */,
+				F118F76572A532DB392D3E36 /* NerpaWatchWidgets */,
+				557392B5C51D579B9255CD45 /* NerpaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		04F01245B3FEEBDECA401B36 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9837DC6C674111956CF6E4B1 /* Assets.xcassets in Resources */,
+				9AE1AEC7A84D55FED63145E9 /* Localizable.xcstrings in Resources */,
+				7A09DE85B1A497F8997C4796 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B01DD3ABCBD52CBC6819BCF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BEE4E463A9D477E0E049ED9 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D5873823544382C7E505BDD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				594238CE7E861AB9A9375EC8 /* Assets.xcassets in Resources */,
+				640AF796A4E227C90CFB6B4F /* InfoPlist.xcstrings in Resources */,
+				7190D5424208C53D9DA269A0 /* Localizable.xcstrings in Resources */,
+				7009E9D94BD5B708B0C75AB0 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		813D98EE54E5FE28765A6BC8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8712B41A2B0FD3C5C201AC8B /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25146D0DA44192F3246B3AA2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A60BD28B38D66AD89A02692 /* ActivityDashboardView.swift in Sources */,
+				DFFD37756CDAA6876D9C9217 /* DashboardView.swift in Sources */,
+				D672F60F69203A0BC92FA4A4 /* EntryForms.swift in Sources */,
+				B6A2F622BC66F159264148FC /* HistoryAndSettings.swift in Sources */,
+				46ABB96FD3625B4E4A5E8EC5 /* MedicationsView.swift in Sources */,
+				F8412C261E5A7BA639048073 /* NerpaApp.swift in Sources */,
+				B29C319EDBBDB45F59AF82A4 /* OnboardingView.swift in Sources */,
+				701CB8FB333CE692BC1AEB00 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		66DE18F43D0B884398444A39 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B92CEB242D6344E6D41CF42 /* NerpaWatchApp.swift in Sources */,
+				4B5034203D4B81B3247F4AA1 /* WatchViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		75A1C8874B11D02E0A855A31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EFC208AAF97FE8EE9EA11C1 /* NerpaWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84E461EA32450394CCD8CB3D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3654AEC5C9EF368FE92ED62B /* NerpaWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		990D60E177DAD4B1B483BC3C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B9FC2A0967D419CEAAA4924 /* NerpaUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4A7F9B2E1ED10E2B476952BE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F118F76572A532DB392D3E36 /* NerpaWatchWidgets */;
+			targetProxy = D26557CDC19880746BAE78B5 /* PBXContainerItemProxy */;
+		};
+		A711DED6538F4828D2ABA1E9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3C7B0FA0C99B7BA8F6B82F67 /* NerpaWidgets */;
+			targetProxy = 4C066E00DE52595492C4E19D /* PBXContainerItemProxy */;
+		};
+		AB678F482216778771CFC753 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 409693AE3B2CC25333339909 /* Nerpa */;
+			targetProxy = 89579DCEFFD0F3B76E23BE7F /* PBXContainerItemProxy */;
+		};
+		C3D7C65F6154997BCEB448D2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA9762BD51A06C35650196E1 /* NerpaWatch */;
+			targetProxy = C204D2A2B763AA045D96FC13 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		127B3E1817C3CE53DEA6F089 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Nerpa;
+			};
+			name = Release;
+		};
+		28B9EFBD4432439338D7A9AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = NerpaWatch/NerpaWatch.entitlements;
+				INFOPLIST_FILE = NerpaWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		2C4ADF000A569FF49848EF38 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Nerpa/Nerpa.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Nerpa/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2F431447375A83454500E1B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		6A650FAF11D6378BDF40F44F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NerpaWatchWidgets/NerpaWatchWidgets.entitlements;
+				INFOPLIST_FILE = NerpaWatchWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri.watchkitapp.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		6B3C8448002753A7E9FF1150 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = NerpaWatch/NerpaWatch.entitlements;
+				INFOPLIST_FILE = NerpaWatch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		76BA5AE824B29E8560D34E72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Nerpa/Nerpa.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Nerpa/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		84AD9C9A2F8819CC3FEF5794 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Nerpa;
+			};
+			name = Debug;
+		};
+		8CB057B31D757C817D123AF1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NerpaWidgets/NerpaWidgets.entitlements;
+				INFOPLIST_FILE = NerpaWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		96E4B4A707D8995949B5BDF7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NerpaWidgets/NerpaWidgets.entitlements;
+				INFOPLIST_FILE = NerpaWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CCFCB6DD27F59C06FFFD0B3E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 4;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		D307B91D5E5413F9449F50B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NerpaWatchWidgets/NerpaWatchWidgets.entitlements;
+				INFOPLIST_FILE = NerpaWatchWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dru1dd.nouri.watchkitapp.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		17BB6803D3F8F235C95D36D4 /* Build configuration list for PBXNativeTarget "NerpaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84AD9C9A2F8819CC3FEF5794 /* Debug */,
+				127B3E1817C3CE53DEA6F089 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		17C51DE2EFBA233D66AB76E4 /* Build configuration list for PBXNativeTarget "Nerpa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2C4ADF000A569FF49848EF38 /* Debug */,
+				76BA5AE824B29E8560D34E72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		24DB56260BBB9398326FE6A1 /* Build configuration list for PBXNativeTarget "NerpaWatchWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A650FAF11D6378BDF40F44F /* Debug */,
+				D307B91D5E5413F9449F50B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9BB04C537922143DEE9CF87B /* Build configuration list for PBXNativeTarget "NerpaWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6B3C8448002753A7E9FF1150 /* Debug */,
+				28B9EFBD4432439338D7A9AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A88A4792D9B43D99A78780A2 /* Build configuration list for PBXProject "Nerpa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F431447375A83454500E1B1 /* Debug */,
+				CCFCB6DD27F59C06FFFD0B3E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DE55C324ADB5FEF9592EA329 /* Build configuration list for PBXNativeTarget "NerpaWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96E4B4A707D8995949B5BDF7 /* Debug */,
+				8CB057B31D757C817D123AF1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C9AD74534D0FEF9149D0978F /* XCLocalSwiftPackageReference "NerpaKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = NerpaKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		037BB9D3864CB7DECD880CD4 /* NerpaKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NerpaKit;
+		};
+		9E5C55CCA375CC942C828CD3 /* NerpaKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NerpaKit;
+		};
+		B1FC94D0B3540811931CD586 /* NerpaKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NerpaKit;
+		};
+		B34D37E9389EB8F9579FF68B /* NerpaKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NerpaKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 231362C384FFAEEB0B8FDCFE /* Project object */;
+}

@@ -1,9 +1,9 @@
 #!/bin/sh
 set -e
 cd "$(git rev-parse --show-toplevel)"
-xcodebuild build -project Nouri.xcodeproj -scheme Nouri \
+xcodebuild build -project Nerpa.xcodeproj -scheme Nerpa \
   -destination 'generic/platform=iOS Simulator' \
   CODE_SIGNING_ALLOWED=NO
-xcodebuild build -project Nouri.xcodeproj -scheme NouriWatch \
+xcodebuild build -project Nerpa.xcodeproj -scheme NerpaWatch \
   -destination 'generic/platform=watchOS Simulator' \
   CODE_SIGNING_ALLOWED=NO
