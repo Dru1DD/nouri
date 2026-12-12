@@ -1,0 +1,48 @@
+{
+  "source": "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/NouriKit/Sources/NouriKit/Domain/MedicationSchedule.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Upcoming",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 141
+        }
+      },
+      {
+        "comment": "",
+        "key": "Due now",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 142
+        }
+      },
+      {
+        "comment": "",
+        "key": "Taken",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 143
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skipped",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 144
+        }
+      },
+      {
+        "comment": "",
+        "key": "Missed",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 145
+        }
+      }
+    ]
+  },
+  "version": 1
+}

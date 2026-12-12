@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>+100 ml</key>
+	<string>+100 ml</string>
+	<key>+250 ml</key>
+	<string>+250 ml</string>
+	<key>+500 ml</key>
+	<string>+500 ml</string>
+	<key>A quick sip keeps you on track.</key>
+	<string>A quick sip keeps you on track.</string>
+	<key>💧 Time for a drink</key>
+	<string>💧 Time for a drink</string>
+</dict>
+</plist>

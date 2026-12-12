@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWatchWidgets-primary.dia",
+    "emit-module-dependencies" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWatchWidgets-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWatchWidgets-primary-emit-module.dia",
+    "pch" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWatchWidgets-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWatchWidgets-primary.swiftdeps"
+  },
+  "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/Widgets/NouriWidgets.swift" : {
+    "const-values" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWidgets.swiftconstvalues",
+    "dependencies" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWidgets.d",
+    "diagnostics" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWidgets.dia",
+    "index-unit-output-path" : "/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWidgets.o",
+    "llvm-bc" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWidgets.bc",
+    "object" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWidgets.o",
+    "swift-dependencies" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWidgets.swiftdeps",
+    "swiftmodule" : "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/build/Build/Intermediates.noindex/Nouri.build/Debug-watchsimulator/NouriWatchWidgets.build/Objects-normal/arm64/NouriWidgets~partial.swiftmodule"
+  }
+}

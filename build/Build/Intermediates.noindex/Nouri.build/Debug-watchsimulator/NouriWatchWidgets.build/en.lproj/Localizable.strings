@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Also remove from Apple Health</key>
+	<string>Also remove from Apple Health</string>
+	<key>Beverages</key>
+	<string>Beverages</string>
+	<key>Cancel</key>
+	<string>Cancel</string>
+	<key>Continue</key>
+	<string>Continue</string>
+	<key>Dashboard</key>
+	<string>Dashboard</string>
+	<key>Data</key>
+	<string>Data</string>
+	<key>Delete</key>
+	<string>Delete</string>
+	<key>Delete All Data</key>
+	<string>Delete All Data</string>
+	<key>Every</key>
+	<string>Every</string>
+	<key>Export Data</key>
+	<string>Export Data</string>
+	<key>Get Started</key>
+	<string>Get Started</string>
+	<key>Hydration reminders</key>
+	<string>Hydration reminders</string>
+	<key>No drinks logged today</key>
+	<string>No drinks logged today.</string>
+	<key>Reminders</key>
+	<string>Reminders</string>
+	<key>Share Export</key>
+	<string>Share Export</string>
+	<key>Today</key>
+	<string>Today</string>
+</dict>
+</plist>

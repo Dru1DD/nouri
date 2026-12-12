@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ %@</key>
+	<string>%@ %@</string>
+	<key>%@ / %@ L</key>
+	<string>%1$@ / %2$@ l</string>
+	<key>%@ / %@ kcal</key>
+	<string>%1$@ / %2$@ kcal</string>
+	<key>%@ L</key>
+	<string>%@ l</string>
+	<key>%@ L / day</key>
+	<string>%@ l / dzień</string>
+	<key>%@ kcal</key>
+	<string>%@ kcal</string>
+	<key>%@ kcal more in Apple Health from other apps</key>
+	<string>Jeszcze %@ kcal w aplikacji Zdrowie z innych aplikacji</string>
+	<key>%@ liters</key>
+	<string>%@ l</string>
+	<key>%@ ml</key>
+	<string>%@ ml</string>
+	<key>%@ ml more in Apple Health from other apps</key>
+	<string>Jeszcze %@ ml w aplikacji Zdrowie z innych aplikacji</string>
+	<key>%@ of %@ liters, %lld percent</key>
+	<string>%1$@ z %2$@ l, %3$lld%%</string>
+	<key>%@ taken</key>
+	<string>Przyjęto %@</string>
+	<key>%@ · %@ kcal</key>
+	<string>%@ · %@ kcal</string>
+	<key>%@ · %@ ml</key>
+	<string>%1$@ · %2$@ ml</string>
+	<key>%@, %lld percent of goal</key>
+	<string>%1$@, %2$lld%% celu</string>
+	<key>%lld</key>
+	<string>%lld</string>
+	<key>%lld / %lld</key>
+	<string>%lld / %lld</string>
+	<key>%lld / %lld taken</key>
+	<string>Przyjęto %1$lld z %2$lld</string>
+	<key>%lld drinks · %@ ml left</key>
+	<string>Napoje: %lld · zostało %@ ml</string>
+	<key>%lld h</key>
+	<string>%lld godz.</string>
+	<key>%lld min</key>
+	<string>%lld min</string>
+	<key>%lld of %lld doses</key>
+	<string>Dawki: %lld z %lld</string>
+	<key>%lld of %lld taken</key>
+	<string>Przyjęto %1$lld z %2$lld</string>
+	<key>%lld of %lld taken, next %@</key>
+	<string>Przyjęto %1$lld z %2$lld, następnie %3$@</string>
+	<key>%lld · %@ ml</key>
+	<string>%lld · %@ ml</string>
+	<key>%lld%%</key>
+	<string>%lld%%</string>
+	<key>%lld%% · %@</key>
+	<string>%1$lld%% · %2$@</string>
+	<key>%lld/%lld</key>
+	<string>%lld/%lld</string>
+	<key>%lld×</key>
+	<string>%lld×</string>
+	<key>+%@ kcal</key>
+	<string>+%@ kcal</string>
+	<key>+%@ ml</key>
+	<string>+%@ ml</string>
+	<key>+%@ ml · %@ kcal</key>
+	<string>+%1$@ ml · %2$@ kcal</string>
+	<key>+%lld</key>
+	<string>+%lld</string>
+	<key>+%lld ml</key>
+	<string>+%lld ml</string>
+	<key>A quick sip keeps you on track.</key>
+	<string>Kilka łyków i trzymasz plan.</string>
+	<key>Add</key>
+	<string>Dodaj</string>
+	<key>Add %@, %@ kilocalories</key>
+	<string>Dodaj %1$@, %2$@ kilokalorii</string>
+	<key>Add %@, %@ milliliters</key>
+	<string>Dodaj %1$@, %2$@ mililitrów</string>
+	<key>Add %lld kilocalories</key>
+	<string>Dodaj %lld kilokalorii</string>
+	<key>Add %lld milliliters</key>
+	<string>Dodaj %lld mililitrów</string>
+	<key>Add %lld milliliters of water</key>
+	<string>Dodaj %lld mililitrów wody</string>
+	<key>Add Amount</key>
+	<string>Dodaj ilość</string>
+	<key>Add Drink</key>
+	<string>Dodaj napój</string>
+	<key>Add Food</key>
+	<string>Dodaj posiłek</string>
+	<key>Add Medication</key>
+	<string>Dodaj lek</string>
+	<key>Add Time</key>
+	<string>Dodaj godzinę</string>
+	<key>Add a medication reminder</key>
+	<string>Dodaj przypomnienie o leku</string>
+	<key>Add a medication to get reminders.</key>
+	<string>Dodaj lek, aby otrzymywać przypomnienia.</string>
+	<key>Add another</key>
+	<string>Dodaj kolejny</string>
+	<key>Add medication</key>
+	<string>Dodaj lek</string>
+	<key>Add your first medication</key>
+	<string>Dodaj pierwszy lek</string>
+	<key>Added %@ kcal</key>
+	<string>Dodano %@ kcal</string>
+	<key>Added %@ ml · %@</key>
+	<string>Dodano %1$@ ml · %2$@</string>
+	<key>Alcohol doesn't count toward your water goal.</key>
+	<string>Alkohol nie wlicza się do celu nawodnienia.</string>
+	<key>All done for today</key>
+	<string>Na dziś wszystko</string>
+	<key>Also remove from Apple Health</key>
+	<string>Usuń także z aplikacji Zdrowie</string>
+	<key>Amount</key>
+	<string>Ilość</string>
+	<key>Amount (ml)</key>
+	<string>Ilość (ml)</string>
+	<key>Appearance</key>
+	<string>Wygląd</string>
+	<key>Apple Health</key>
+	<string>Apple Zdrowie</string>
+	<key>Apple Health isn't available on this device.</key>
+	<string>Apple Zdrowie nie jest dostępne na tym urządzeniu.</string>
+	<key>Average</key>
+	<string>Średnio</string>
+	<key>Back</key>
+	<string>Wstecz</string>
+	<key>Beverages</key>
+	<string>Napoje</string>
+	<key>Break from</key>
+	<string>Przerwa od</string>
+	<key>Break until</key>
+	<string>Przerwa do</string>
+	<key>Buttons for logging water on Today and Apple Watch. Swipe to remove, hold and drag to reorder.</key>
+	<string>Przyciski do zapisywania wody na ekranie Dziś i na Apple Watch. Przesuń, aby usunąć; przytrzymaj i przeciągnij, aby zmienić kolejność.</string>
+	<key>Calendar</key>
+	<string>Kalendarz</string>
+	<key>Calorie Presets</key>
+	<string>Szablony kalorii</string>
+	<key>Calories</key>
+	<string>Kalorie</string>
+	<key>Calories (kcal)</key>
+	<string>Kalorie (kcal)</string>
+	<key>Can't Save Amount</key>
+	<string>Nie można zapisać ilości</string>
+	<key>Cancel</key>
+	<string>Anuluj</string>
+	<key>Choose drink</key>
+	<string>Wybierz napój</string>
+	<key>Colors for the app, widgets and Apple Watch.</key>
+	<string>Kolory aplikacji, widżetów i Apple Watch.</string>
+	<key>Connect Apple Health</key>
+	<string>Połącz z aplikacją Zdrowie</string>
+	<key>Connected</key>
+	<string>Połączono</string>
+	<key>Connected to Apple Health</key>
+	<string>Połączono z aplikacją Zdrowie</string>
+	<key>Continue</key>
+	<string>Kontynuuj</string>
+	<key>Custom amount</key>
+	<string>Własna ilość</string>
+	<key>Daily Goals</key>
+	<string>Cele dzienne</string>
+	<key>Daily water goal</key>
+	<string>Dzienny cel wody</string>
+	<key>Dashboard</key>
+	<string>Panel</string>
+	<key>Data</key>
+	<string>Dane</string>
+	<key>Date</key>
+	<string>Data</string>
+	<key>Day</key>
+	<string>Dzień</string>
+	<key>Days</key>
+	<string>Dni</string>
+	<key>Delete</key>
+	<string>Usuń</string>
+	<key>Delete All Data</key>
+	<string>Usuń wszystkie dane</string>
+	<key>Deleted %@ kcal</key>
+	<string>Usunięto %@ kcal</string>
+	<key>Deleted %@ ml · %@</key>
+	<string>Usunięto %@ ml · %@</string>
+	<key>Dose</key>
+	<string>Dawka</string>
+	<key>Dose amount</key>
+	<string>Ilość</string>
+	<key>Dose reminders with Taken, Snooze and Skip</key>
+	<string>Przypomnienia o dawkach z przyciskami Przyjęto, Drzemka i Pomiń</string>
+	<key>Dose taken</key>
+	<string>Dawka przyjęta</string>
+	<key>Dose unit</key>
+	<string>Jednostka</string>
+	<key>Doses taken today and the next reminder.</key>
+	<string>Przyjęte dziś dawki i następne przypomnienie.</string>
+	<key>Drink</key>
+	<string>Napój</string>
+	<key>Drink logged</key>
+	<string>Zapisano napój</string>
+	<key>Drinks</key>
+	<string>Napoje</string>
+	<key>Edit Amount</key>
+	<string>Edytuj ilość</string>
+	<key>Edit Drink</key>
+	<string>Edytuj napój</string>
+	<key>Edit Food</key>
+	<string>Edytuj posiłek</string>
+	<key>Edit Medication</key>
+	<string>Edytuj lek</string>
+	<key>Edit quick-add amount, %lld milliliters</key>
+	<string>Edytuj ilość szybkiego dodawania, %lld mililitrów</string>
+	<key>Enter an amount from %lld to %lld ml.</key>
+	<string>Wpisz ilość od %lld do %lld ml.</string>
+	<key>Every</key>
+	<string>Co</string>
+	<key>Every day</key>
+	<string>Codziennie</string>
+	<key>Example Today widget</key>
+	<string>Przykładowy widżet Dziś</string>
+	<key>Example notification: %@</key>
+	<string>Przykładowe powiadomienie: %@</string>
+	<key>Export Data</key>
+	<string>Eksportuj dane</string>
+	<key>Export creates a JSON file on this device. Delete All removes Nouri data on iPhone and syncs deletions to Apple Watch.</key>
+	<string>Eksport tworzy plik JSON na tym urządzeniu. Usuń wszystko kasuje dane Nouri na iPhonie i synchronizuje usunięcie z Apple Watch.</string>
+	<key>Fine-tune</key>
+	<string>Dokładniej</string>
+	<key>First nudge today at %@</key>
+	<string>Pierwsze przypomnienie dziś o %@</string>
+	<key>First nudge tomorrow at %@</key>
+	<string>Pierwsze przypomnienie jutro o %@</string>
+	<key>Food</key>
+	<string>Jedzenie</string>
+	<key>From %lld to %lld ml.</key>
+	<string>Od %lld do %lld ml.</string>
+	<key>Gentle reminders</key>
+	<string>Delikatne przypomnienia</string>
+	<key>Get Started</key>
+	<string>Zaczynamy</string>
+	<key>Hydration</key>
+	<string>Nawodnienie</string>
+	<key>Hydration reminders</key>
+	<string>Przypomnienia o nawodnieniu</string>
+	<key>Keep it on your Home Screen</key>
+	<string>Miej go na ekranie początkowym</string>
+	<key>Let's start</key>
+	<string>Zaczynajmy</string>
+	<key>Log a drink in a tap, never miss a dose. Takes a minute to set up.</key>
+	<string>Zapisuj napoje jednym dotknięciem i nie pomijaj dawek. Konfiguracja zajmie minutę.</string>
+	<key>Log a drink or mark a dose to see today here.</key>
+	<string>Zapisz napój lub zaznacz dawkę, aby zobaczyć tu dzisiejszy dzień.</string>
+	<key>Log drinks to see which beverages you have most often.</key>
+	<string>Zapisuj napoje, aby zobaczyć, co pijesz najczęściej.</string>
+	<key>Long-press the Home Screen, tap Edit → Add Widget, then pick Nouri: Water Tracker → Today.</key>
+	<string>Przytrzymaj ekran początkowy, stuknij Edycja → Dodaj widżet, a potem wybierz Nouri: Water Tracker → Dziś.</string>
+	<key>Manage</key>
+	<string>Zarządzaj</string>
+	<key>Mark %@ taken</key>
+	<string>Oznacz %@ jako przyjęty</string>
+	<key>Medications</key>
+	<string>Leki</string>
+	<key>Medications this week</key>
+	<string>Leki w tym tygodniu</string>
+	<key>Midday break</key>
+	<string>Przerwa w ciągu dnia</string>
+	<key>Most adults need 2–3 L a day. You can change it anytime.</key>
+	<string>Większość dorosłych potrzebuje 2–3 l dziennie. Możesz to zmienić w każdej chwili.</string>
+	<key>Name</key>
+	<string>Nazwa</string>
+	<key>Name (optional)</key>
+	<string>Nazwa (opcjonalnie)</string>
+	<key>New Medication</key>
+	<string>Nowy lek</string>
+	<key>Next %@ %@</key>
+	<string>Następnie: %@ %@</string>
+	<key>Next month</key>
+	<string>Następny miesiąc</string>
+	<key>Next: %@</key>
+	<string>Następnie: %@</string>
+	<key>Next: %@ %@</key>
+	<string>Następnie: %1$@ %2$@</string>
+	<key>Night quiet from</key>
+	<string>Cisza nocna od</string>
+	<key>Night quiet until</key>
+	<string>Cisza nocna do</string>
+	<key>No Medications</key>
+	<string>Brak leków</string>
+	<key>No activity</key>
+	<string>Brak wpisów</string>
+	<key>No doses scheduled this week.</key>
+	<string>W tym tygodniu brak zaplanowanych dawek.</string>
+	<key>No doses today</key>
+	<string>Dziś brak dawek</string>
+	<key>No drinks logged today</key>
+	<string>Brak napojów dzisiaj.</string>
+	<key>No drinks or doses on this day.</key>
+	<string>Tego dnia brak napojów i dawek.</string>
+	<key>No drinks this week yet.</key>
+	<string>W tym tygodniu brak jeszcze napojów.</string>
+	<key>Not now</key>
+	<string>Nie teraz</string>
+	<key>Notes</key>
+	<string>Notatki</string>
+	<key>Nothing logged</key>
+	<string>Nic nie zapisano</string>
+	<key>Nothing logged yet</key>
+	<string>Na razie nic nie zapisano</string>
+	<key>Notifications are off, so reminders can't be delivered.</key>
+	<string>Powiadomienia są wyłączone, więc przypomnienia nie dotrą.</string>
+	<key>Notifications are off. Open Settings to enable them.</key>
+	<string>Powiadomienia są wyłączone. Włącz je w Ustawieniach.</string>
+	<key>Nouri only reminds you about medications you add yourself. It does not give medical advice.</key>
+	<string>Nouri przypomina tylko o lekach dodanych przez Ciebie. Aplikacja nie udziela porad medycznych.</string>
+	<key>Nouri reminds you about medications and hydration you configure. It does not provide medical advice.</key>
+	<string>Nouri przypomina o lekach i wodzie zgodnie z Twoimi ustawieniami. Nie udziela porad medycznych.</string>
+	<key>Nouri saves water and calories you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app.</key>
+	<string>Nouri zapisuje wodę i kalorie w aplikacji Zdrowie i osobno pokazuje dane z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie.</string>
+	<key>Nouri saves water you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app.</key>
+	<string>Nouri zapisuje wodę w aplikacji Zdrowie i osobno pokazuje ilości z innych aplikacji. Dostęp możesz zmienić w aplikacji Zdrowie.</string>
+	<key>Nouri: Water Tracker</key>
+	<string>Nouri: Water Tracker</string>
+	<key>OK</key>
+	<string>OK</string>
+	<key>On Apple Watch, add the Nouri Hydration and Medications complications to your watch face.</key>
+	<string>Na Apple Watch dodaj do tarczy komplikacje Nouri Nawodnienie i Leki.</string>
+	<key>Once</key>
+	<string>Jednorazowo</string>
+	<key>Once, %@</key>
+	<string>Jednorazowo, %@</string>
+	<key>One permission covers doses and water. Nights stay quiet.</key>
+	<string>Jedna zgoda obejmuje leki i wodę. Noce pozostają ciche.</string>
+	<key>One tap logging, on iPhone and Apple Watch</key>
+	<string>Zapis jednym dotknięciem na iPhonie i Apple Watch</string>
+	<key>Only samples Nouri created are removed. Data from other apps is left alone.</key>
+	<string>Usuwane są tylko wpisy utworzone przez Nouri. Dane z innych aplikacji pozostają nietknięte.</string>
+	<key>Open Settings</key>
+	<string>Otwórz Ustawienia</string>
+	<key>Opens the entry for editing</key>
+	<string>Otwiera wpis do edycji</string>
+	<key>Optional. Nouri only reminds you about what you add yourself.</key>
+	<string>Opcjonalnie. Nouri przypomina tylko o tym, co sam dodasz.</string>
+	<key>Optionally save the water you log to Health and see what other apps logged.</key>
+	<string>Opcjonalnie zapisuj wodę w aplikacji Zdrowie i zobacz, co zapisały inne aplikacje.</string>
+	<key>Palette</key>
+	<string>Paleta</string>
+	<key>Paused</key>
+	<string>Wstrzymane</string>
+	<key>Previous month</key>
+	<string>Poprzedni miesiąc</string>
+	<key>Quick Add</key>
+	<string>Szybkie dodawanie</string>
+	<key>Quick Add holds up to %lld amounts.</key>
+	<string>Szybkie dodawanie mieści maksymalnie %lld ilości.</string>
+	<key>Quick add</key>
+	<string>Szybkie dodanie</string>
+	<key>Recent Activity</key>
+	<string>Ostatnie wpisy</string>
+	<key>Regularly</key>
+	<string>Regularnie</string>
+	<key>Reminder %lld</key>
+	<string>Przypomnienie %lld</string>
+	<key>Reminders</key>
+	<string>Przypomnienia</string>
+	<key>Reminders active</key>
+	<string>Przypomnienia włączone</string>
+	<key>Reminders pause once today's water goal is met and start again tomorrow. They never fire during night quiet hours or the midday break.</key>
+	<string>Przypomnienia wstrzymują się po osiągnięciu dzisiejszego celu i wracają jutro. Nigdy nie pojawiają się w czasie ciszy nocnej ani przerwy w ciągu dnia.</string>
+	<key>Repeat</key>
+	<string>Powtarzanie</string>
+	<key>Save</key>
+	<string>Zapisz</string>
+	<key>Save as quick preset</key>
+	<string>Zapisz jako szablon</string>
+	<key>Scheduled %@</key>
+	<string>Zaplanowano %@</string>
+	<key>Scheduled %@ · logged %@</key>
+	<string>Zaplanowano %@ · zapisano %@</string>
+	<key>Settings</key>
+	<string>Ustawienia</string>
+	<key>Seven day hydration chart</key>
+	<string>Wykres nawodnienia z siedmiu dni</string>
+	<key>Seven day medications chart</key>
+	<string>Wykres leków z siedmiu dni</string>
+	<key>Share Export</key>
+	<string>Udostępnij eksport</string>
+	<key>Shows what was logged that day</key>
+	<string>Pokazuje, co zapisano tego dnia</string>
+	<key>Skip</key>
+	<string>Pomiń</string>
+	<key>Snooze</key>
+	<string>Odłóż</string>
+	<key>Stays on your devices. No account.</key>
+	<string>Dane zostają na Twoich urządzeniach. Bez konta.</string>
+	<key>Step %lld of %lld</key>
+	<string>Krok %lld z %lld</string>
+	<key>Taken</key>
+	<string>Przyjęto</string>
+	<key>Taken · Snooze 10 min · Skip</key>
+	<string>Przyjęto · Drzemka 10 min · Pomiń</string>
+	<key>Tap a quick-add amount above to log your first drink.</key>
+	<string>Stuknij ilość powyżej, aby zapisać pierwszy napój.</string>
+	<key>This amount is already in Quick Add.</key>
+	<string>Ta ilość jest już w szybkim dodawaniu.</string>
+	<key>This permanently removes drinks, food, medications, presets and reminder settings on this device. Your Apple Watch will receive the deletions.</key>
+	<string>Napoje, jedzenie, leki, presety i ustawienia przypomnień zostaną trwale usunięte z tego urządzenia. Usunięcie trafi też na Apple Watch.</string>
+	<key>Time</key>
+	<string>Godzina</string>
+	<key>Times</key>
+	<string>Godziny</string>
+	<key>Times per day</key>
+	<string>Razy dziennie</string>
+	<key>Today</key>
+	<string>Dziś</string>
+	<key>Today's water intake.</key>
+	<string>Dzisiejsze spożycie wody.</string>
+	<key>Undo</key>
+	<string>Cofnij</string>
+	<key>Undo +%@ kcal</key>
+	<string>Cofnij +%@ kcal</string>
+	<key>Undo +%@ ml</key>
+	<string>Cofnij +%@ ml</string>
+	<key>Unit</key>
+	<string>Jednostka</string>
+	<key>Vitamin D</key>
+	<string>Witamina D</string>
+	<key>Water</key>
+	<string>Woda</string>
+	<key>Water and medications together.</key>
+	<string>Woda i leki razem.</string>
+	<key>Water and medications, in one place</key>
+	<string>Woda i leki w jednym miejscu</string>
+	<key>Water reminders</key>
+	<string>Przypomnienia o wodzie</string>
+	<key>Water this week</key>
+	<string>Woda w tym tygodniu</string>
+	<key>Your daily water goal</key>
+	<string>Twój dzienny cel wody</string>
+	<key>Your medications</key>
+	<string>Twoje leki</string>
+	<key>kcal</key>
+	<string>kcal</string>
+	<key>ml</key>
+	<string>ml</string>
+	<key>now</key>
+	<string>teraz</string>
+	<key>of %@ L</key>
+	<string>z %@ l</string>
+	<key>of %@ L · %lld%%</key>
+	<string>z %1$@ l · %2$lld%%</string>
+	<key>of %@ L · 64%%</key>
+	<string>z %@ l · 64%%</string>
+	<key>of %@ kcal · %lld%%</key>
+	<string>z %1$@ kcal · %2$lld%%</string>
+	<key>tablet</key>
+	<string>tabletka</string>
+	<key>—</key>
+	<string>—</string>
+	<key>≈ %@ kcal</key>
+	<string>≈ %@ kcal</string>
+	<key>≈ %lld glasses</key>
+	<string>≈ %lld szkl. po 250 ml</string>
+	<key>💊 %@</key>
+	<string>💊 %@</string>
+	<key>💧 Time for a drink</key>
+	<string>💧 Czas się napić</string>
+</dict>
+</plist>

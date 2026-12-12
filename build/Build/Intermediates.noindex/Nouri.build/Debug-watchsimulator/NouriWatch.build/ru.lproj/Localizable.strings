@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ %@</key>
+	<string>%@ %@</string>
+	<key>%@ / %@ L</key>
+	<string>%1$@ / %2$@ л</string>
+	<key>%@ / %@ kcal</key>
+	<string>%1$@ / %2$@ ккал</string>
+	<key>%@ L</key>
+	<string>%@ л</string>
+	<key>%@ L / day</key>
+	<string>%@ л / день</string>
+	<key>%@ kcal</key>
+	<string>%@ ккал</string>
+	<key>%@ kcal more in Apple Health from other apps</key>
+	<string>Ещё %@ ккал в «Здоровье» из других приложений</string>
+	<key>%@ liters</key>
+	<string>%@ л</string>
+	<key>%@ ml</key>
+	<string>%@ мл</string>
+	<key>%@ ml more in Apple Health from other apps</key>
+	<string>Ещё %@ мл в «Здоровье» из других приложений</string>
+	<key>%@ of %@ liters, %lld percent</key>
+	<string>%1$@ из %2$@ л, %3$lld%%</string>
+	<key>%@ taken</key>
+	<string>Принято %@</string>
+	<key>%@ · %@ kcal</key>
+	<string>%@ · %@ ккал</string>
+	<key>%@ · %@ ml</key>
+	<string>%1$@ · %2$@ мл</string>
+	<key>%@, %lld percent of goal</key>
+	<string>%1$@, %2$lld%% от цели</string>
+	<key>%lld</key>
+	<string>%lld</string>
+	<key>%lld / %lld</key>
+	<string>%lld / %lld</string>
+	<key>%lld / %lld taken</key>
+	<string>Принято %1$lld из %2$lld</string>
+	<key>%lld drinks · %@ ml left</key>
+	<string>Напитков: %lld · осталось %@ мл</string>
+	<key>%lld h</key>
+	<string>%lld ч</string>
+	<key>%lld min</key>
+	<string>%lld мин</string>
+	<key>%lld of %lld doses</key>
+	<string>Приёмов: %lld из %lld</string>
+	<key>%lld of %lld taken</key>
+	<string>Принято %1$lld из %2$lld</string>
+	<key>%lld of %lld taken, next %@</key>
+	<string>Принято %1$lld из %2$lld, далее %3$@</string>
+	<key>%lld · %@ ml</key>
+	<string>%lld · %@ мл</string>
+	<key>%lld%%</key>
+	<string>%lld%%</string>
+	<key>%lld%% · %@</key>
+	<string>%1$lld%% · %2$@</string>
+	<key>%lld/%lld</key>
+	<string>%lld/%lld</string>
+	<key>%lld×</key>
+	<string>%lld×</string>
+	<key>+%@ kcal</key>
+	<string>+%@ ккал</string>
+	<key>+%@ ml</key>
+	<string>+%@ мл</string>
+	<key>+%@ ml · %@ kcal</key>
+	<string>+%1$@ мл · %2$@ ккал</string>
+	<key>+%lld</key>
+	<string>+%lld</string>
+	<key>+%lld ml</key>
+	<string>+%lld мл</string>
+	<key>A quick sip keeps you on track.</key>
+	<string>Пара глотков — и вы в графике.</string>
+	<key>Add</key>
+	<string>Добавить</string>
+	<key>Add %@, %@ kilocalories</key>
+	<string>Добавить %1$@, %2$@ килокалорий</string>
+	<key>Add %@, %@ milliliters</key>
+	<string>Добавить %1$@, %2$@ миллилитров</string>
+	<key>Add %lld kilocalories</key>
+	<string>Добавить %lld килокалорий</string>
+	<key>Add %lld milliliters</key>
+	<string>Добавить %lld миллилитров</string>
+	<key>Add %lld milliliters of water</key>
+	<string>Добавить %lld миллилитров воды</string>
+	<key>Add Amount</key>
+	<string>Добавить объём</string>
+	<key>Add Drink</key>
+	<string>Добавить напиток</string>
+	<key>Add Food</key>
+	<string>Добавить еду</string>
+	<key>Add Medication</key>
+	<string>Добавить лекарство</string>
+	<key>Add Time</key>
+	<string>Добавить время</string>
+	<key>Add a medication reminder</key>
+	<string>Добавить напоминание о лекарстве</string>
+	<key>Add a medication to get reminders.</key>
+	<string>Добавьте лекарство, чтобы получать напоминания.</string>
+	<key>Add another</key>
+	<string>Добавить ещё</string>
+	<key>Add medication</key>
+	<string>Добавить лекарство</string>
+	<key>Add your first medication</key>
+	<string>Добавьте первое лекарство</string>
+	<key>Added %@ kcal</key>
+	<string>Добавлено %@ ккал</string>
+	<key>Added %@ ml · %@</key>
+	<string>Добавлено %1$@ мл · %2$@</string>
+	<key>Alcohol doesn't count toward your water goal.</key>
+	<string>Алкоголь не учитывается в норме воды.</string>
+	<key>All done for today</key>
+	<string>На сегодня всё</string>
+	<key>Also remove from Apple Health</key>
+	<string>Также удалить из «Здоровье»</string>
+	<key>Amount</key>
+	<string>Количество</string>
+	<key>Amount (ml)</key>
+	<string>Объём (мл)</string>
+	<key>Appearance</key>
+	<string>Оформление</string>
+	<key>Apple Health</key>
+	<string>Apple Здоровье</string>
+	<key>Apple Health isn't available on this device.</key>
+	<string>Apple Здоровье недоступно на этом устройстве.</string>
+	<key>Average</key>
+	<string>В среднем</string>
+	<key>Back</key>
+	<string>Назад</string>
+	<key>Beverages</key>
+	<string>Напитки</string>
+	<key>Break from</key>
+	<string>Перерыв с</string>
+	<key>Break until</key>
+	<string>Перерыв до</string>
+	<key>Buttons for logging water on Today and Apple Watch. Swipe to remove, hold and drag to reorder.</key>
+	<string>Кнопки для записи воды на экране «Сегодня» и на Apple Watch. Смахните, чтобы удалить; удерживайте и перетащите, чтобы изменить порядок.</string>
+	<key>Calendar</key>
+	<string>Календарь</string>
+	<key>Calorie Presets</key>
+	<string>Шаблоны калорий</string>
+	<key>Calories</key>
+	<string>Калории</string>
+	<key>Calories (kcal)</key>
+	<string>Калории (ккал)</string>
+	<key>Can't Save Amount</key>
+	<string>Не удалось сохранить объём</string>
+	<key>Cancel</key>
+	<string>Отмена</string>
+	<key>Choose drink</key>
+	<string>Выбрать напиток</string>
+	<key>Colors for the app, widgets and Apple Watch.</key>
+	<string>Цвета приложения, виджетов и Apple Watch.</string>
+	<key>Connect Apple Health</key>
+	<string>Подключить «Здоровье»</string>
+	<key>Connected</key>
+	<string>Подключено</string>
+	<key>Connected to Apple Health</key>
+	<string>Подключено к «Здоровью»</string>
+	<key>Continue</key>
+	<string>Продолжить</string>
+	<key>Custom amount</key>
+	<string>Своё количество</string>
+	<key>Daily Goals</key>
+	<string>Цели на день</string>
+	<key>Daily water goal</key>
+	<string>Дневная цель по воде</string>
+	<key>Dashboard</key>
+	<string>Сводка</string>
+	<key>Data</key>
+	<string>Данные</string>
+	<key>Date</key>
+	<string>Дата</string>
+	<key>Day</key>
+	<string>День</string>
+	<key>Days</key>
+	<string>Дни</string>
+	<key>Delete</key>
+	<string>Удалить</string>
+	<key>Delete All Data</key>
+	<string>Удалить все данные</string>
+	<key>Deleted %@ kcal</key>
+	<string>Удалено %@ ккал</string>
+	<key>Deleted %@ ml · %@</key>
+	<string>Удалено %@ мл · %@</string>
+	<key>Dose</key>
+	<string>Доза</string>
+	<key>Dose amount</key>
+	<string>Количество</string>
+	<key>Dose reminders with Taken, Snooze and Skip</key>
+	<string>Напоминания о приёме с кнопками «Принято», «Отложить» и «Пропустить»</string>
+	<key>Dose taken</key>
+	<string>Приём отмечен</string>
+	<key>Dose unit</key>
+	<string>Единица</string>
+	<key>Doses taken today and the next reminder.</key>
+	<string>Принятые сегодня дозы и следующее напоминание.</string>
+	<key>Drink</key>
+	<string>Напиток</string>
+	<key>Drink logged</key>
+	<string>Есть напитки</string>
+	<key>Drinks</key>
+	<string>Напитки</string>
+	<key>Edit Amount</key>
+	<string>Изменить объём</string>
+	<key>Edit Drink</key>
+	<string>Изменить напиток</string>
+	<key>Edit Food</key>
+	<string>Изменить еду</string>
+	<key>Edit Medication</key>
+	<string>Изменить лекарство</string>
+	<key>Edit quick-add amount, %lld milliliters</key>
+	<string>Изменить объём быстрого добавления, %lld миллилитров</string>
+	<key>Enter an amount from %lld to %lld ml.</key>
+	<string>Введите объём от %lld до %lld мл.</string>
+	<key>Every</key>
+	<string>Каждые</string>
+	<key>Every day</key>
+	<string>Каждый день</string>
+	<key>Example Today widget</key>
+	<string>Пример виджета «Сегодня»</string>
+	<key>Example notification: %@</key>
+	<string>Пример уведомления: %@</string>
+	<key>Export Data</key>
+	<string>Экспорт данных</string>
+	<key>Export creates a JSON file on this device. Delete All removes Nouri data on iPhone and syncs deletions to Apple Watch.</key>
+	<string>Экспорт создаёт JSON-файл на этом устройстве. «Удалить всё» стирает данные Nouri на iPhone и синхронизирует удаление с Apple Watch.</string>
+	<key>Fine-tune</key>
+	<string>Точнее</string>
+	<key>First nudge today at %@</key>
+	<string>Первое напоминание сегодня в %@</string>
+	<key>First nudge tomorrow at %@</key>
+	<string>Первое напоминание завтра в %@</string>
+	<key>Food</key>
+	<string>Еда</string>
+	<key>From %lld to %lld ml.</key>
+	<string>От %lld до %lld мл.</string>
+	<key>Gentle reminders</key>
+	<string>Мягкие напоминания</string>
+	<key>Get Started</key>
+	<string>Начать</string>
+	<key>Hydration</key>
+	<string>Вода</string>
+	<key>Hydration reminders</key>
+	<string>Напоминания о воде</string>
+	<key>Keep it on your Home Screen</key>
+	<string>Держите под рукой на экране «Домой»</string>
+	<key>Let's start</key>
+	<string>Начнём</string>
+	<key>Log a drink in a tap, never miss a dose. Takes a minute to set up.</key>
+	<string>Записывайте воду в одно касание и не пропускайте приём лекарств. Настройка займёт минуту.</string>
+	<key>Log a drink or mark a dose to see today here.</key>
+	<string>Запишите напиток или отметьте приём — и сегодняшний день появится здесь.</string>
+	<key>Log drinks to see which beverages you have most often.</key>
+	<string>Записывайте напитки, чтобы видеть, что вы пьёте чаще всего.</string>
+	<key>Long-press the Home Screen, tap Edit → Add Widget, then pick Nouri: Water Tracker → Today.</key>
+	<string>Удерживайте палец на экране «Домой», нажмите «Изменить» → «Добавить виджет» и выберите Nouri: Water Tracker → «Сегодня».</string>
+	<key>Manage</key>
+	<string>Управлять</string>
+	<key>Mark %@ taken</key>
+	<string>Отметить %@ как принятое</string>
+	<key>Medications</key>
+	<string>Лекарства</string>
+	<key>Medications this week</key>
+	<string>Лекарства за неделю</string>
+	<key>Midday break</key>
+	<string>Дневной перерыв</string>
+	<key>Most adults need 2–3 L a day. You can change it anytime.</key>
+	<string>Большинству взрослых нужно 2–3 л в день. Цель можно изменить в любой момент.</string>
+	<key>Name</key>
+	<string>Название</string>
+	<key>Name (optional)</key>
+	<string>Название (необязательно)</string>
+	<key>New Medication</key>
+	<string>Новое лекарство</string>
+	<key>Next %@ %@</key>
+	<string>Далее: %@ %@</string>
+	<key>Next month</key>
+	<string>Следующий месяц</string>
+	<key>Next: %@</key>
+	<string>Далее: %@</string>
+	<key>Next: %@ %@</key>
+	<string>Далее: %1$@ %2$@</string>
+	<key>Night quiet from</key>
+	<string>Ночная тишина с</string>
+	<key>Night quiet until</key>
+	<string>Ночная тишина до</string>
+	<key>No Medications</key>
+	<string>Нет лекарств</string>
+	<key>No activity</key>
+	<string>Нет записей</string>
+	<key>No doses scheduled this week.</key>
+	<string>На этой неделе приёмов не запланировано.</string>
+	<key>No doses today</key>
+	<string>Сегодня приёмов нет</string>
+	<key>No drinks logged today</key>
+	<string>Сегодня напитки ещё не записаны.</string>
+	<key>No drinks or doses on this day.</key>
+	<string>В этот день нет напитков и приёмов.</string>
+	<key>No drinks this week yet.</key>
+	<string>На этой неделе напитков пока нет.</string>
+	<key>Not now</key>
+	<string>Не сейчас</string>
+	<key>Notes</key>
+	<string>Заметки</string>
+	<key>Nothing logged</key>
+	<string>Ничего не записано</string>
+	<key>Nothing logged yet</key>
+	<string>Пока ничего не записано</string>
+	<key>Notifications are off, so reminders can't be delivered.</key>
+	<string>Уведомления выключены, напоминания не придут.</string>
+	<key>Notifications are off. Open Settings to enable them.</key>
+	<string>Уведомления выключены. Включите их в Настройках.</string>
+	<key>Nouri only reminds you about medications you add yourself. It does not give medical advice.</key>
+	<string>Nouri напоминает только о лекарствах, которые вы добавили сами. Приложение не даёт медицинских рекомендаций.</string>
+	<key>Nouri reminds you about medications and hydration you configure. It does not provide medical advice.</key>
+	<string>Nouri напоминает о лекарствах и воде так, как вы настроили. Приложение не даёт медицинских рекомендаций.</string>
+	<key>Nouri saves water and calories you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app.</key>
+	<string>Nouri сохраняет записанные воду и калории в «Здоровье» и отдельно показывает данные других приложений. Доступ можно изменить в приложении «Здоровье».</string>
+	<key>Nouri saves water you log to Health, and shows amounts other apps logged separately. You can change access anytime in the Health app.</key>
+	<string>Nouri сохраняет записанную воду в «Здоровье» и отдельно показывает то, что записали другие приложения. Доступ можно изменить в приложении «Здоровье».</string>
+	<key>Nouri: Water Tracker</key>
+	<string>Nouri: Water Tracker</string>
+	<key>OK</key>
+	<string>OK</string>
+	<key>On Apple Watch, add the Nouri Hydration and Medications complications to your watch face.</key>
+	<string>На Apple Watch добавьте на циферблат расширения Nouri «Вода» и «Лекарства».</string>
+	<key>Once</key>
+	<string>Однократно</string>
+	<key>Once, %@</key>
+	<string>Однократно, %@</string>
+	<key>One permission covers doses and water. Nights stay quiet.</key>
+	<string>Одно разрешение — и для лекарств, и для воды. Ночью тихо.</string>
+	<key>One tap logging, on iPhone and Apple Watch</key>
+	<string>Запись в одно касание на iPhone и Apple Watch</string>
+	<key>Only samples Nouri created are removed. Data from other apps is left alone.</key>
+	<string>Удаляются только записи, созданные Nouri. Данные других приложений не затрагиваются.</string>
+	<key>Open Settings</key>
+	<string>Открыть Настройки</string>
+	<key>Opens the entry for editing</key>
+	<string>Открывает запись для изменения</string>
+	<key>Optional. Nouri only reminds you about what you add yourself.</key>
+	<string>Необязательно. Nouri напоминает только о том, что вы добавили сами.</string>
+	<key>Optionally save the water you log to Health and see what other apps logged.</key>
+	<string>По желанию сохраняйте воду в «Здоровье» и смотрите, что записали другие приложения.</string>
+	<key>Palette</key>
+	<string>Палитра</string>
+	<key>Paused</key>
+	<string>На паузе</string>
+	<key>Previous month</key>
+	<string>Предыдущий месяц</string>
+	<key>Quick Add</key>
+	<string>Быстрое добавление</string>
+	<key>Quick Add holds up to %lld amounts.</key>
+	<string>В быстром добавлении может быть не больше %lld значений.</string>
+	<key>Quick add</key>
+	<string>Быстрое добавление</string>
+	<key>Recent Activity</key>
+	<string>Последние записи</string>
+	<key>Regularly</key>
+	<string>Регулярно</string>
+	<key>Reminder %lld</key>
+	<string>Напоминание %lld</string>
+	<key>Reminders</key>
+	<string>Напоминания</string>
+	<key>Reminders active</key>
+	<string>Напоминания включены</string>
+	<key>Reminders pause once today's water goal is met and start again tomorrow. They never fire during night quiet hours or the midday break.</key>
+	<string>Напоминания останавливаются, когда дневная цель по воде выполнена, и возобновляются завтра. Они не приходят в часы ночной тишины и во время дневного перерыва.</string>
+	<key>Repeat</key>
+	<string>Повтор</string>
+	<key>Save</key>
+	<string>Сохранить</string>
+	<key>Save as quick preset</key>
+	<string>Сохранить как шаблон</string>
+	<key>Scheduled %@</key>
+	<string>По плану %@</string>
+	<key>Scheduled %@ · logged %@</key>
+	<string>По плану %@ · отмечено %@</string>
+	<key>Settings</key>
+	<string>Настройки</string>
+	<key>Seven day hydration chart</key>
+	<string>График воды за семь дней</string>
+	<key>Seven day medications chart</key>
+	<string>График приёмов за семь дней</string>
+	<key>Share Export</key>
+	<string>Поделиться экспортом</string>
+	<key>Shows what was logged that day</key>
+	<string>Показывает, что было записано в этот день</string>
+	<key>Skip</key>
+	<string>Пропустить</string>
+	<key>Snooze</key>
+	<string>Отложить</string>
+	<key>Stays on your devices. No account.</key>
+	<string>Данные остаются на ваших устройствах. Без аккаунта.</string>
+	<key>Step %lld of %lld</key>
+	<string>Шаг %lld из %lld</string>
+	<key>Taken</key>
+	<string>Принято</string>
+	<key>Taken · Snooze 10 min · Skip</key>
+	<string>Принято · Отложить на 10 мин · Пропустить</string>
+	<key>Tap a quick-add amount above to log your first drink.</key>
+	<string>Нажмите объём выше, чтобы записать первый напиток.</string>
+	<key>This amount is already in Quick Add.</key>
+	<string>Этот объём уже есть в быстром добавлении.</string>
+	<key>This permanently removes drinks, food, medications, presets and reminder settings on this device. Your Apple Watch will receive the deletions.</key>
+	<string>Напитки, еда, лекарства, пресеты и настройки напоминаний будут удалены с этого устройства навсегда. Удаление дойдёт и до Apple Watch.</string>
+	<key>Time</key>
+	<string>Время</string>
+	<key>Times</key>
+	<string>Время приёма</string>
+	<key>Times per day</key>
+	<string>Раз в день</string>
+	<key>Today</key>
+	<string>Сегодня</string>
+	<key>Today's water intake.</key>
+	<string>Сколько воды выпито сегодня.</string>
+	<key>Undo</key>
+	<string>Отменить</string>
+	<key>Undo +%@ kcal</key>
+	<string>Отменить +%@ ккал</string>
+	<key>Undo +%@ ml</key>
+	<string>Отменить +%@ мл</string>
+	<key>Unit</key>
+	<string>Единица</string>
+	<key>Vitamin D</key>
+	<string>Витамин D</string>
+	<key>Water</key>
+	<string>Вода</string>
+	<key>Water and medications together.</key>
+	<string>Вода и лекарства вместе.</string>
+	<key>Water and medications, in one place</key>
+	<string>Вода и лекарства в одном месте</string>
+	<key>Water reminders</key>
+	<string>Напоминания о воде</string>
+	<key>Water this week</key>
+	<string>Вода за неделю</string>
+	<key>Your daily water goal</key>
+	<string>Ваша дневная цель по воде</string>
+	<key>Your medications</key>
+	<string>Ваши лекарства</string>
+	<key>kcal</key>
+	<string>ккал</string>
+	<key>ml</key>
+	<string>мл</string>
+	<key>now</key>
+	<string>сейчас</string>
+	<key>of %@ L</key>
+	<string>из %@ л</string>
+	<key>of %@ L · %lld%%</key>
+	<string>из %1$@ л · %2$lld%%</string>
+	<key>of %@ L · 64%%</key>
+	<string>из %@ л · 64%%</string>
+	<key>of %@ kcal · %lld%%</key>
+	<string>из %1$@ ккал · %2$lld%%</string>
+	<key>tablet</key>
+	<string>таблетка</string>
+	<key>—</key>
+	<string>—</string>
+	<key>≈ %@ kcal</key>
+	<string>≈ %@ ккал</string>
+	<key>≈ %lld glasses</key>
+	<string>≈ %lld стак. по 250 мл</string>
+	<key>💊 %@</key>
+	<string>💊 %@</string>
+	<key>💧 Time for a drink</key>
+	<string>💧 Время попить</string>
+</dict>
+</plist>

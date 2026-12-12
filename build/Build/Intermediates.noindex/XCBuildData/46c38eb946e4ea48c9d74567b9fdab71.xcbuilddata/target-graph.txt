@@ -1,0 +1,12 @@
+Target dependency graph (5 targets)
+Target 'NouriWatch' in project 'Nouri'
+➜ Explicit dependency on target 'NouriWatchWidgets' in project 'Nouri'
+➜ Explicit dependency on target 'NouriKit' in project 'NouriKit'
+Target 'NouriWatchWidgets' in project 'Nouri'
+➜ Explicit dependency on target 'NouriKit' in project 'NouriKit'
+Target 'NouriKit' in project 'NouriKit'
+➜ Explicit dependency on target 'NouriKit' in project 'NouriKit'
+➜ Explicit dependency on target 'NouriKit_NouriKit' in project 'NouriKit'
+Target 'NouriKit' in project 'NouriKit'
+➜ Explicit dependency on target 'NouriKit_NouriKit' in project 'NouriKit'
+Target 'NouriKit_NouriKit' in project 'NouriKit' (no dependencies)

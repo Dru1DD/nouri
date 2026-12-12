@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%lld upcoming reminders scheduled</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Zaplanowano %lld przypomnienia</string>
+			<key>many</key>
+			<string>Zaplanowano %lld przypomnień</string>
+			<key>one</key>
+			<string>Zaplanowano %lld przypomnienie</string>
+			<key>other</key>
+			<string>Zaplanowano %lld przypomnienia</string>
+		</dict>
+	</dict>
+	<key>Every %lld h</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Co %lld godz.</string>
+			<key>many</key>
+			<string>Co %lld godz.</string>
+			<key>one</key>
+			<string>Co godzinę</string>
+			<key>other</key>
+			<string>Co %lld godz.</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

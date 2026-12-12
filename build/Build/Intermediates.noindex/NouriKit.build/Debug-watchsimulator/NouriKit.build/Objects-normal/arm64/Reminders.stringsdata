@@ -1,0 +1,80 @@
+{
+  "source": "/Users/dru1dd/Documents/Work/pet-projects/nuori_project/nouri/NouriKit/Sources/NouriKit/Reminders/Reminders.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "💊 Time to take %@",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "💧 Time for a drink",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 198
+        }
+      },
+      {
+        "comment": "",
+        "key": "A quick sip keeps you on track.",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 199
+        }
+      },
+      {
+        "comment": "",
+        "key": "Taken",
+        "location": {
+          "startingColumn": 88,
+          "startingLine": 291
+        }
+      },
+      {
+        "comment": "",
+        "key": "Snooze 10 min",
+        "location": {
+          "startingColumn": 89,
+          "startingLine": 292
+        }
+      },
+      {
+        "comment": "",
+        "key": "Skip",
+        "location": {
+          "startingColumn": 87,
+          "startingLine": 293
+        }
+      },
+      {
+        "comment": "",
+        "key": "+100 ml",
+        "location": {
+          "startingColumn": 83,
+          "startingLine": 331
+        }
+      },
+      {
+        "comment": "",
+        "key": "+250 ml",
+        "location": {
+          "startingColumn": 83,
+          "startingLine": 332
+        }
+      },
+      {
+        "comment": "",
+        "key": "+500 ml",
+        "location": {
+          "startingColumn": 83,
+          "startingLine": 333
+        }
+      }
+    ]
+  },
+  "version": 1
+}

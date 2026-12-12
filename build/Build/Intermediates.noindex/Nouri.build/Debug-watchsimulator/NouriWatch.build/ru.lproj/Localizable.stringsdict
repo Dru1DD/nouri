@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%lld upcoming reminders scheduled</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Запланировано %lld напоминания</string>
+			<key>many</key>
+			<string>Запланировано %lld напоминаний</string>
+			<key>one</key>
+			<string>Запланировано %lld напоминание</string>
+			<key>other</key>
+			<string>Запланировано %lld напоминания</string>
+		</dict>
+	</dict>
+	<key>Every %lld h</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Каждые %lld ч</string>
+			<key>many</key>
+			<string>Каждые %lld ч</string>
+			<key>one</key>
+			<string>Каждый час</string>
+			<key>other</key>
+			<string>Каждые %lld ч</string>
+		</dict>
+	</dict>
+</dict>
+</plist>
